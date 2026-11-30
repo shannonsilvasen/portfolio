@@ -1,0 +1,967 @@
+<title>Shannon Lea Silvasen</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Portfolio for Shannon Lea Silvasen, grafisk designer med fokus på annoncekreativer, e-mailkampagner og flows, visuelle identiteter og print.">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Caveat:wght@500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Layout: sticky header, one-column flow. Home = case grid; case = quick overview then deep page; about+contact on one page. */
+:root{--bg:#f5f3ef;--fg:#15130f;--mut:#5d5850;--line:#dcd7cc;--card:#fffdf9;--acc:#ff5a36;
+--grad:linear-gradient(120deg,#ff4d4d,#ff7a3c 55%,#ffb347);--l1:84%;--l2:70%;--phc:#15140f99;
+--navbg:rgba(255,255,255,.78);--gl:rgba(255,255,255,.52);--glb:rgba(255,255,255,.78);--gls:rgba(21,19,15,.07);--gridc:rgba(21,19,15,.045);--p1:#fbdccd;--p2:#fbe9c6;--p3:#dfe8dc;--p4:#efe6dc;--hand:#cf3a12;
+--ser:'Instrument Sans',Inter,system-ui,-apple-system,'Segoe UI',sans-serif;--sans:'Instrument Sans',Inter,system-ui,-apple-system,'Segoe UI',sans-serif;--mono:'DM Mono',ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f0f0d;--fg:#f3efe7;--mut:#a29d92;--line:#2b2a26;--card:#181714;--l1:34%;--l2:22%;--phc:#f3efe7aa;--navbg:rgba(24,23,20,.78);--gl:rgba(255,255,255,.065);--glb:rgba(255,255,255,.15);--gls:rgba(0,0,0,.35);--gridc:rgba(243,239,231,.05);--p1:#3a2a22;--p2:#3a3322;--p3:#243028;--p4:#2d2a25;--hand:#ffa37a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f0f0d;--fg:#f3efe7;--mut:#a29d92;--line:#2b2a26;--card:#181714;--l1:34%;--l2:22%;--phc:#f3efe7aa;--navbg:rgba(24,23,20,.78);--gl:rgba(255,255,255,.065);--glb:rgba(255,255,255,.15);--gls:rgba(0,0,0,.35);--gridc:rgba(243,239,231,.05);--p1:#3a2a22;--p2:#3a3322;--p3:#243028;--p4:#2d2a25;--hand:#ffa37a;color-scheme:dark}
+html{background:var(--bg)}
+body{margin:0;background-color:var(--bg);background-image:linear-gradient(var(--gridc) 1px,transparent 1px),linear-gradient(90deg,var(--gridc) 1px,transparent 1px);background-size:48px 48px;color:var(--fg);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--ser);font-weight:400;letter-spacing:-0.04em;margin:0;text-wrap:balance}
+.hl,.pull,.num,.body h4,.subh,.hobs b,.gbd b,.facts .n,.res b,.hv h4,.tc .qm{letter-spacing:-0.035em}
+em{font-style:italic}
+.hl em{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+
+/* header */
+header{position:sticky;top:calc(env(safe-area-inset-top,0px) + 12px);z-index:20;margin-top:12px;pointer-events:none}
+header .bar{pointer-events:auto;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:9px 10px 9px 26px;border-radius:99px;background:var(--navbg);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid color-mix(in srgb,var(--fg) 9%,transparent);box-shadow:0 8px 30px rgba(21,19,15,.06)}
+.logo{display:flex;line-height:1;text-decoration:none;color:var(--fg);flex:none}
+.lg{font:600 24px/1 var(--sans);letter-spacing:-0.03em}.lg span{color:var(--acc)}
+.right{display:flex;align-items:center;gap:12px}
+nav{display:flex;align-items:center;gap:30px}
+nav a{position:relative;white-space:nowrap;color:var(--mut);text-decoration:none;font-size:14.5px;font-weight:500;padding:4px 0;transition:color .3s}
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--grad);transform:scaleX(0);transform-origin:left;transition:transform .35s}
+nav a:hover,nav a.on{color:var(--fg)}nav a:hover::after,nav a.on::after{transform:scaleX(1)}
+.lang{display:flex;border:1px solid var(--line);border-radius:99px;padding:2px}
+.lang button{border:0;background:transparent;color:var(--mut);font:600 12px var(--sans);padding:5px 10px;border-radius:99px;cursor:pointer;transition:.25s}
+.lang button:hover{color:var(--fg)}.lang button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.navcta{display:inline-flex;align-items:center;white-space:nowrap;padding:12px 22px;border-radius:99px;background:var(--fg);color:var(--bg);font:600 14px/1 var(--sans);text-decoration:none;transition:transform .25s,background .25s}
+.navcta:hover{background:var(--grad);color:#fff;transform:translateY(-1px)}
+
+/* home */
+@keyframes pulse{50%{box-shadow:0 0 0 6px #3ac56933}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+.rise{animation:rise .6s both}
+.mono{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase}
+.hand{font-family:'Caveat',var(--sans),cursive;font-weight:600}
+.disp{font-family:var(--sans);font-weight:400;letter-spacing:-0.04em;line-height:1.02;margin:0}
+.home{padding-top:20px}
+
+/* teaser hero */
+.reel{position:relative;height:700px;border-radius:32px;overflow:hidden;background:#15130f}
+.stage{position:absolute;inset:0;overflow:hidden}
+.sc{position:absolute;left:0;top:0;width:100%;height:100%;opacity:0;animation:scn 18s infinite;overflow:hidden}
+@keyframes scn{0%{opacity:0;transform:scale(1.05)}4%{opacity:1}29%{opacity:1}34%{opacity:0;transform:scale(1)}100%{opacity:0;transform:scale(1.05)}}
+.sc .txt{position:absolute;right:56px;bottom:84px;width:560px;color:#fff}
+.sc .k,.txt2 .k{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;opacity:.9}
+.sc .big{margin:14px 0 0;font-size:80px}
+.txt2{position:absolute;left:496px;top:100px;width:300px;color:#fff}
+.txt2 .big{margin:14px 0 0;font-size:54px}
+.txt2 .big.xl{font-size:112px;letter-spacing:-0.06em}
+.txt2 .sub{margin:14px 0 0;font-size:16px;line-height:1.45;opacity:.95}
+.bg-in{background:linear-gradient(135deg,#15130f,#3a1f16 60%,#7a3a1f);background-size:160% 160%;animation:scn 18s infinite 0s,pan 14s ease-in-out infinite alternate}
+.bg-or{background:linear-gradient(135deg,#ff4d4d,#ff7a3c 55%,#ffb347);background-size:160% 160%;animation:scn 18s infinite 6s,pan 16s ease-in-out infinite alternate}
+.bg-gr{background:linear-gradient(135deg,#1f3a2f,#3f6b57 60%,#7fa38d);background-size:160% 160%;animation:scn 18s infinite 12s,pan 18s ease-in-out infinite alternate}
+@keyframes pan{0%{background-position:0% 30%}100%{background-position:100% 70%}}
+.kimimg{position:absolute;right:0;top:0;width:62%;height:100%;object-fit:cover;animation:zoom 20s linear infinite}
+.shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(15,13,10,.8) 0%,rgba(15,13,10,.1) 55%,rgba(15,13,10,.35) 100%)}
+@keyframes zoom{0%{transform:scale(1)}25%{transform:scale(1.08)}100%{transform:scale(1.08)}}
+.ring{position:absolute;right:-120px;top:-80px;width:560px;height:560px;border-radius:50%;border:56px solid rgba(255,255,255,.14);animation:spin 24s linear infinite}
+.ring2{position:absolute;right:140px;bottom:-200px;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.12)}
+@keyframes spin{to{transform:rotate(360deg) scale(1.06)}}
+.rbs{position:absolute;z-index:3;right:56px;bottom:40px;display:flex;gap:6px}
+.rb{position:relative;width:44px;height:3px;border-radius:3px;background:rgba(255,255,255,.4);overflow:hidden}
+.rb i{position:absolute;left:0;top:0;width:100%;height:100%;background:#fff;transform-origin:left;transform:scaleX(0);animation:rfill 18s infinite}
+.rb:nth-child(2) i{animation-delay:6s}.rb:nth-child(3) i{animation-delay:12s}
+@keyframes rfill{0%{transform:scaleX(0)}33.3%{transform:scaleX(1)}33.31%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+
+/* glass panel */
+.glass{position:absolute;left:24px;top:24px;bottom:24px;width:440px;box-sizing:border-box;padding:28px 30px 26px;border-radius:24px;background:rgba(20,18,36,.62);-webkit-backdrop-filter:blur(26px);backdrop-filter:blur(26px);border:1px solid rgba(255,255,255,.2);color:#fff;display:flex;flex-direction:column;z-index:4}
+.gtop{display:flex;align-items:center;gap:12px}
+.avr{flex:none;width:144px;height:144px;box-sizing:border-box;padding:4px;border-radius:50%;background:var(--grad)}
+.avr img{display:block;width:136px;height:136px;border-radius:50%;object-fit:cover;border:3px solid #1a1830;box-sizing:border-box}
+.hnote{position:relative;flex:1;min-width:0;height:120px}
+.hnote .hi{position:absolute;left:44px;top:4px;font-size:28px;line-height:1;color:#ffb78a;transform:rotate(-4deg);white-space:nowrap}
+.hnote svg{position:absolute;left:-4px;top:42px;width:90px;height:50px;fill:none;stroke:#ffb78a;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.gpill{order:-1;display:inline-flex;align-items:center;gap:9px;margin:0 0 18px;align-self:flex-start;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.14);font-size:11px;letter-spacing:.04em;word-spacing:-.22em}
+.gpill i{flex:none;width:8px;height:8px;border-radius:50%;background:#4be3a0;box-shadow:0 0 8px #4be3a0}
+.glass h1{order:-3;margin:0 0 12px;font-size:47px;line-height:1.12;text-wrap:balance}
+.glass p{order:-2;margin:0 0 20px;font-size:14.5px;line-height:1.5;opacity:.92}
+.circ{position:relative;display:inline-block;font-style:normal}
+.circ svg{position:absolute;left:-10%;top:-22%;width:120%;height:150%;overflow:visible;pointer-events:none;fill:none;stroke:#ff7a3c;stroke-width:3.5;stroke-linecap:round}
+.gts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.gt{display:inline-block;padding:6px 13px;border-radius:99px;font-size:12.5px;font-weight:500;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);color:#fff;text-decoration:none;transition:background .25s,border-color .25s}
+.gt:hover{background:rgba(255,255,255,.28);border-color:rgba(255,255,255,.5)}
+.gbot{margin-top:auto;padding-top:18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.seebtn{display:inline-flex;align-items:center;gap:14px;padding:6px 6px 6px 24px;border:0;border-radius:99px;background:#fff;color:#15130f;font:600 14.5px/1 var(--sans);cursor:pointer;transition:transform .25s}
+.seebtn:hover{transform:translateY(-2px)}
+.seebtn span{width:38px;height:38px;border-radius:50%;background:#ff5a36;display:grid;place-items:center}
+.seebtn svg{width:17px;height:17px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.gbot .hand{font-size:25px;line-height:.95;color:#ffb78a;text-align:right;transform:rotate(-3deg)}
+.glass a:focus-visible,.glass button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+
+/* stickers + sparkles */
+.stk{position:absolute;z-index:3;padding:10px 18px;border-radius:14px;font-size:16px;font-weight:600;box-shadow:0 10px 24px rgba(0,0,0,.25);animation:bob 5s ease-in-out infinite alternate;transform:rotate(var(--r))}
+.stk.lt{background:#fff;color:#15130f}.stk.dk{background:#15130f;color:#fff}
+.stk i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:9px;background:var(--grad)}
+.st1{--r:-5deg;right:70px;top:56px}.st2{--r:4deg;right:200px;top:116px;animation-delay:-2s}.st3{--r:-3deg;right:70px;top:186px;animation-delay:-3.5s}.st4{--r:5deg;right:250px;top:214px;animation-delay:-1s}
+@keyframes bob{0%{transform:rotate(var(--r)) translateY(0)}100%{transform:rotate(var(--r)) translateY(-10px)}}
+
+/* phone mockups */
+.fl{position:absolute;left:660px;top:350px;width:800px;display:grid;grid-template-columns:repeat(12,1fr);gap:14px;transform:rotate(-14deg);transform-origin:0 0;pointer-events:none}
+.fl .p{grid-column:span 3}.fl .l{grid-column:span 4}
+.fc{margin:0;border-radius:3px;overflow:hidden;box-shadow:0 14px 30px rgba(0,0,0,.3),0 2px 6px rgba(0,0,0,.18);animation:fcs 18s infinite backwards;animation-delay:calc(12s + var(--fd,0s))}
+.fc img{display:block;width:100%;height:auto;border-radius:0;cursor:default}
+@keyframes fcs{0%{opacity:0;translate:0 44px}5%{opacity:1;translate:0 0}100%{opacity:1;translate:0 0}}
+@media (prefers-reduced-motion:reduce){.fc{animation:none}}
+.pn{position:absolute;width:250px;height:510px;box-sizing:border-box;padding:8px;border-radius:40px;background:#111;box-shadow:0 30px 60px rgba(0,0,0,.4),inset 0 0 0 2px #3a3a3e;animation:pb 7s ease-in-out infinite alternate;transform:rotate(var(--r)) scale(var(--s,1))}
+@keyframes pb{0%{transform:rotate(var(--r)) scale(var(--s,1)) translateY(0)}100%{transform:rotate(var(--r)) scale(var(--s,1)) translateY(-12px)}}
+.pn.a{right:64px;bottom:-80px;--r:4deg}.pn.b{right:340px;bottom:-190px;--r:-6deg;animation-delay:-3s}
+.scr{position:relative;width:100%;height:100%;border-radius:32px;background:#fff;overflow:hidden;color:#15130f;font-family:var(--sans);font-size:11px;line-height:1.4;text-align:left}
+.nt{position:absolute;left:50%;top:8px;transform:translateX(-50%);width:72px;height:19px;border-radius:12px;background:#111;z-index:3}
+.fh{display:flex;align-items:center;gap:7px;padding:36px 10px 7px}
+.fav{flex:none;width:24px;height:24px;border-radius:50%;overflow:hidden;background:linear-gradient(120deg,#ff4d4d,#ffb347)}
+.fav .fi{display:grid;place-items:center;width:100%;height:100%;background:#15130f;color:#fff;font:600 11px/1 var(--sans)}.fav img{display:block;width:100%;height:100%;object-fit:cover}
+.fh b{display:block;font-size:11px;line-height:1.1}.fh small{display:block;font-size:9px;color:#6b675e}
+.cr{position:relative;width:100%;aspect-ratio:4/5;overflow:hidden}
+.ctab{display:flex;justify-content:space-between;align-items:center;padding:9px 10px;background:#f1efe9;font-weight:600;font-size:10.5px}
+.act{display:flex;gap:11px;padding:8px 10px 0}
+.cap{padding:5px 10px;font-size:10px;line-height:1.4;color:#3a3630}
+.emsc{position:absolute;left:0;top:0;width:100%;animation:escr 9s ease-in-out infinite alternate}
+.emx{position:absolute;inset:0;background:#fff;overflow:hidden}.emx img{position:absolute;left:0;top:0;width:100%;height:auto;display:block;opacity:0;animation:emv 36s linear infinite}.emx img+img{animation-delay:-18s}
+@keyframes emv{0%,16.6%{opacity:1;transform:translateY(0)}33.3%,49.9%{opacity:1;transform:translateY(calc(var(--d,200px) * -1))}50%,100%{opacity:0;transform:translateY(0)}}
+@keyframes escr{0%{transform:translateY(0)}100%{transform:translateY(-120px)}}
+.adx{position:absolute;inset:0;background:#15130f}.adx img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:adfade 12s infinite}
+@keyframes adfade{0%{opacity:0}4%{opacity:1}30%{opacity:1}34%{opacity:0}100%{opacity:0}}
+.pl{display:inline-block;padding:6px 12px;border-radius:99px;font-weight:600;font-size:10.5px}
+
+/* stats strip */
+.strip{display:flex;flex-wrap:wrap;margin:40px 0 0;border-top:1px solid color-mix(in srgb,var(--fg) 15%,transparent);border-bottom:1px solid color-mix(in srgb,var(--fg) 15%,transparent)}
+.strip>div{flex:1 1 240px;padding:26px 0 26px 28px;min-width:0;border-left:1px solid color-mix(in srgb,var(--fg) 15%,transparent)}
+.strip>div:first-child{padding-left:0;border-left:0}
+.strip .disp{font-size:46px}.strip .mono{margin-top:8px;color:var(--mut)}
+
+/* cases head */
+.cshead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;margin:88px 0 32px;scroll-margin-top:96px}
+.brk{position:relative;display:inline-block;padding:14px 34px}
+.brk b{position:absolute;width:22px;height:22px;border:0 solid #ff7a3c;border-image:var(--grad) 1}
+.brk .a{left:0;top:0;border-width:3px 0 0 3px}.brk .b{right:0;top:0;border-width:3px 3px 0 0}.brk .c{left:0;bottom:0;border-width:0 0 3px 3px}.brk .d{right:0;bottom:0;border-width:0 3px 3px 0}
+.brk h2{font-size:clamp(40px,5vw,56px)}
+.mark{background:var(--grad);color:#15130f;padding:0 10px;margin:0 -4px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid color-mix(in srgb,var(--fg) 25%,transparent);background:color-mix(in srgb,var(--card) 50%,transparent);color:var(--fg);border-radius:99px;padding:8px 18px;font:500 14px var(--sans);cursor:pointer;transition:.25s}
+.chip:hover{border-color:var(--fg)}.chip.on{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:28px}
+.ph{display:grid;place-items:center;font-size:13px;color:var(--phc);background:linear-gradient(140deg,hsl(var(--h) 55% var(--l1)),hsl(calc(var(--h) + 35) 50% var(--l2)))}
+.card{position:relative;display:block;aspect-ratio:4/5;border-radius:24px;overflow:hidden;color:#fff;text-decoration:none;animation:rise .6s both;animation-delay:calc(var(--i)*70ms);background:#222}
+.card[hidden]{display:none}
+.card .ph,.card .cv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.card:hover .ph,.card:hover .cv{transform:scale(1.06)}
+.hv{position:absolute;inset:0;z-index:2;display:flex;align-items:flex-end;padding:26px 22px;background:rgba(21,20,15,.88);clip-path:inset(100% 0 0 0);transition:clip-path .55s cubic-bezier(.2,.7,.2,1)}
+.hv-in{transform:translateY(18px);opacity:0;transition:transform .55s .08s cubic-bezier(.2,.7,.2,1),opacity .4s .12s}
+.hv h4{margin:0 0 10px;font:400 clamp(28px,2.6vw,34px)/1.1 var(--ser);color:#f5f2ec;text-wrap:balance}
+.hv p{margin:0 0 20px;color:#d2cdc1;font:400 15px/1.4 var(--sans)}
+.hv-b{display:inline-block;background:var(--grad);color:#15130f;font:600 14px/1 var(--sans);padding:12px 22px;border-radius:99px}
+.hv~.ov{transition:opacity .25s}
+.card:focus-visible .hv{clip-path:inset(0)}.card:focus-visible .hv-in{transform:none;opacity:1}.card:focus-visible .hv~.ov{opacity:0}
+@media (hover:hover){.card:hover .hv{clip-path:inset(0)}.card:hover .hv-in{transform:none;opacity:1}.card:hover .hv~.ov{opacity:0}}
+.badge{position:absolute;top:14px;left:14px;font-size:12px;padding:3px 10px;border-radius:99px;background:#0007;color:#fff;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.ov{position:absolute;inset:auto 0 0;padding:90px 24px 24px;background:linear-gradient(transparent,rgba(15,13,10,.85));display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.ov small{font:500 11px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;opacity:.92}
+.card h3{font-size:36px;line-height:1;margin-top:6px}
+.arr{flex:none;width:44px;height:44px;border-radius:50%;background:#ff5a36;color:#fff;display:grid;place-items:center;transition:transform .35s}
+.card:hover .arr,.card:focus-visible .arr{transform:scale(1.1)}
+
+/* case pages */
+.back{display:inline-block;margin:28px 0 20px;color:var(--mut);text-decoration:none;transition:.3s}.back:hover{color:var(--fg);transform:translateX(-4px)}
+.tag{display:block;width:fit-content;margin:0 0 14px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:600;font-size:14px;line-height:1.3}
+.qh{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:end;animation:rise .6s both}
+.qh>*{min-width:0}
+h1{font-size:clamp(40px,6vw,76px);line-height:1.08}
+.lead{font-size:19px;color:var(--mut);max-width:34em;margin:16px 0 0}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:0;border-top:1px solid var(--line);padding-top:20px}
+.meta dt{font-size:13px;color:var(--mut)}.meta dd{margin:2px 0 0;font-weight:500}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);margin:44px 0 0;border-top:1px solid var(--line)}
+.kpis>div{padding:22px 20px 22px 0;min-width:0}.kpis>div+div{border-left:1px solid var(--line);padding-left:20px}
+.num{display:block;width:fit-content;font:400 clamp(38px,4.4vw,56px)/1.05 var(--ser);background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
+.kpis span:not(.num){display:block;margin-top:6px;font-size:14px;color:var(--mut);max-width:16em}
+.proof{display:flex;gap:44px;flex-wrap:wrap;margin:30px 0 2px}.proof>div{min-width:0}.proof span:not(.num){display:block;margin-top:4px;font-size:14px;color:var(--mut)}
+.tz{margin:56px 0 44px}
+.tzh{display:flex;justify-content:space-between;align-items:flex-end;gap:12px 24px;flex-wrap:wrap;margin-bottom:14px}
+.tzh h3{font-size:30px;margin:0}.tzh p{margin:4px 0 0;color:var(--mut)}
+.tzl{font-weight:500;color:var(--fg);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px;transition:border-color .2s}
+.tzl span{display:inline-block;transition:transform .2s}.tzl:hover{border-color:var(--acc)}.tzl:hover span{transform:translateX(4px)}
+.tzv{display:block;color:inherit;min-width:0}.mq.tzv img{height:380px;border-radius:14px;cursor:pointer}.tzv .mq-half{gap:20px;padding-right:20px}
+.wall{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;margin:8px 0 56px}.mq{min-width:0}
+.mq h3{font-size:26px;margin:0 0 10px}
+.mq-view{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.mq-track{display:flex;width:max-content;animation:mq var(--d,44s) linear infinite;animation-direction:var(--dir,normal)}
+.mq:hover .mq-track{animation-play-state:paused}
+.mq-half{display:flex;gap:16px;padding-right:16px;flex:none}
+.mq .ad,.mq img,.mq video{height:220px;flex:none;border-radius:12px}.mq video{width:auto;aspect-ratio:1/1;display:block;background:#15140f}.mq img{width:auto;display:block;cursor:zoom-in}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.mq-view{overflow-x:auto;-webkit-mask-image:none;mask-image:none}.mq-track{width:auto}.mq-half[aria-hidden]{display:none}}
+@media (max-width:760px){.mq .ad,.mq img,.mq video{height:170px}.mq.tzv img{height:290px}}
+.credit{margin:14px 0 0;font-size:14px;color:var(--mut)}
+.note{margin:0 0 56px;font-size:13px;color:var(--mut)}@media (max-width:760px){.note{margin-bottom:40px}}
+.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin:40px 0}
+.gal>*{min-width:0}
+.gal .ph{border-radius:14px;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s;animation:rise .7s both}
+.gal .ph:hover{transform:translateY(-5px);box-shadow:0 18px 40px #0003}
+.s6{grid-column:span 6;aspect-ratio:16/8}.s3{grid-column:span 3;aspect-ratio:1}.s2{grid-column:span 2;aspect-ratio:4/5}
+.gal figure{margin:0}.gal .sp2{grid-column:span 2}.gal .sp3{grid-column:span 3}.gal .sp6{grid-column:span 6}
+.emw{position:relative;margin:8px 0 56px}.qh+.emw{margin-top:44px}.emctl[hidden]{display:none}.emctl button{position:absolute;top:var(--emy,45%);transform:translateY(-50%);z-index:2;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 6px 18px -6px #0004;transition:border-color .25s,color .25s,opacity .25s,transform .25s}.emctl button[data-em="-1"]{left:12px}.emctl button[data-em="1"]{right:12px}.emctl button:hover:not(:disabled){border-color:var(--acc);color:var(--acc);transform:translateY(-50%) scale(1.06)}.emctl button:disabled{opacity:0;pointer-events:none}.emctl button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}@media (max-width:760px){.emctl button{width:40px;height:40px;font-size:17px}.emctl button[data-em="-1"]{left:8px}.emctl button[data-em="1"]{right:8px}}
+.stackg{display:grid;gap:30px;margin:8px 0 56px}.qh+.stackg{margin-top:44px}.stackg figure{margin:0}.stackg.mix{grid-template-columns:1fr 1fr;align-items:start}.stackg.mix figure{grid-column:1/-1}.stackg.mix figure.half{grid-column:auto}@media(max-width:700px){.stackg.mix figure.half{grid-column:1/-1}}.stackg figcaption{margin-top:10px;font-size:14px;color:var(--mut)}
+.emg{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x proximity;margin:0;padding:0 0 14px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}.emg figure{margin:0;flex:0 0 min(520px,82%);scroll-snap-align:start}.emg figcaption{margin-top:10px}.emg:focus-visible{outline:2px solid var(--acc);outline-offset:4px;border-radius:8px}
+figure img,.shot img{display:block;width:100%;height:auto;border-radius:14px;cursor:zoom-in;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
+figure img:hover{transform:translateY(-5px);box-shadow:0 18px 40px #0003}
+figcaption{font-size:14px;color:var(--mut);margin-top:10px}
+.cta{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:32px;border:1px solid var(--line);border-radius:20px;background:var(--card);margin-bottom:56px}
+.cta h3{font-size:32px}.cta p{margin:4px 0 0;color:var(--mut)}
+.btn{display:inline-flex;gap:10px;align-items:center;white-space:nowrap;background:var(--fg);color:var(--bg);padding:14px 26px;border-radius:99px;text-decoration:none;font-weight:500;border:1px solid transparent;transition:.3s}
+.btn:hover{background:var(--grad);color:#fff;border-color:transparent;transform:translateY(-2px)}.btn span{transition:transform .3s}.btn:hover span{transform:translateX(5px)}
+.btn.o{background:transparent;color:var(--fg);border-color:var(--line)}.btn.o:hover{background:transparent;border-color:var(--acc);color:var(--acc)}
+
+/* deep page */
+.hl{font:400 clamp(26px,3.6vw,44px)/1.15 var(--ser);margin:20px 0 0;max-width:20em}
+.sec{display:grid;grid-template-columns:200px 1fr;gap:32px;padding:40px 0;border-top:1px solid var(--line)}
+.sec>*{min-width:0}
+.sec h2{font-size:28px;font-style:italic;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;width:fit-content;height:fit-content}
+.sec.brand{display:block;border-top:0;padding:0;margin:4px 0 52px}
+.bp{position:relative;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;gap:28px clamp(28px,5vw,72px);align-items:start;border:1px solid var(--line);border-radius:28px;padding:clamp(26px,5vw,56px);background:radial-gradient(110% 90% at 100% 0%,color-mix(in srgb,var(--acc) 13%,transparent),transparent 62%),var(--card)}
+.bp>*{min-width:0}
+.bp h2{font:600 13px/1 var(--sans);font-style:normal;letter-spacing:.14em;text-transform:uppercase;margin:0 0 22px}
+.pull{font:400 clamp(30px,3.6vw,46px)/1.1 var(--ser);margin:0;text-wrap:balance}
+.br{padding-top:35px}
+.br p{margin:0 0 1em;font-size:16px;line-height:1.7;color:var(--fg);max-width:34em}.br p:last-child{margin:0}
+.btags{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:clamp(24px,3vw,34px) 0 0;padding:0}
+.btags li{padding:8px 16px;border:1px solid var(--line);border-radius:999px;font-size:14px;background:var(--bg)}
+@media (max-width:760px){.bp{grid-template-columns:1fr}.br{padding-top:0}}
+.soon{margin:26px 0 8px;max-width:760px;padding:clamp(28px,5vw,48px) 26px;text-align:center;border:2px dashed color-mix(in srgb,var(--acc) 75%,var(--line));border-radius:22px;background:repeating-linear-gradient(135deg,transparent 0 14px,color-mix(in srgb,var(--fg) 4%,transparent) 14px 15px),var(--card)}
+.sbig{display:block;font:italic 400 clamp(34px,5vw,56px)/1.05 var(--ser);background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;width:fit-content;margin:0 auto}
+.spill{display:inline-flex;align-items:center;gap:8px;margin:12px 0 0 20px;font:600 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:999px;color:var(--fg);border:1px solid color-mix(in srgb,var(--acc) 55%,var(--line));background:color-mix(in srgb,var(--acc) 10%,var(--bg))}
+.spill i{width:8px;height:8px;border-radius:50%;background:var(--grad);animation:dotpulse 1.8s ease-in-out infinite}
+.subw{min-width:0}
+.soon-sec .body h4,.soon-sec .body p{color:var(--mut)}
+.sflow{display:flex;align-items:center;margin:26px auto 0;max-width:520px}
+.sflow b{flex:0 1 64px;min-width:0;height:84px;border-radius:12px;background:linear-gradient(100deg,var(--line) 30%,color-mix(in srgb,var(--line) 35%,var(--card)) 50%,var(--line) 70%);background-size:200% 100%;animation:shim 2.4s linear infinite}
+.sflow u{flex:1;min-width:10px;border-top:2px dashed var(--line)}
+@keyframes shim{to{background-position:-200% 0}}
+@keyframes dotpulse{50%{transform:scale(1.6);opacity:.5}}
+.soon-card{aspect-ratio:4/5;overflow:visible;display:flex;flex-direction:column;justify-content:space-between;gap:14px;padding:22px;color:var(--fg);cursor:default;background:var(--p1);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.soon-card:nth-child(4n+2){background:var(--p2)}.soon-card:nth-child(4n+3){background:var(--p1)}.soon-card:nth-child(4n+4){background:var(--p3)}.soon-card:nth-child(4n+5){background:var(--p4)}
+.soon-card:hover{transform:translateY(-4px)}
+.sc-top{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;font-weight:500;color:var(--mut)}
+.spill{display:inline-flex;align-items:center;margin:0;flex:none;padding:6px 12px;border-radius:10px;background:#fff;color:#15130f;font:700 11.5px var(--sans);box-shadow:0 4px 12px rgba(21,19,15,.12);transform:rotate(-3deg)}
+.spill i{display:none}
+.soon-card:nth-child(even) .spill{transform:rotate(3deg)}
+.soon-card h3{font-size:clamp(28px,2.6vw,36px);line-height:1;margin:0}
+.sc-d{margin:10px 0 0;font-size:14px;line-height:1.45;color:var(--mut);max-width:30ch}
+.sc-w{font-size:13px;line-height:1.45;border-top:1px solid color-mix(in srgb,var(--fg) 20%,transparent);padding-top:12px;margin-top:14px}
+.sc-w b{display:block;font:500 10px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-bottom:4px}
+.sc-w em{display:block;margin-top:6px;color:var(--mut)}
+.sc-w .tlink{color:var(--hand);border-bottom-color:var(--hand)}
+.soon .spill{margin:12px 0 0 20px}
+.sec.has-sub{padding-bottom:6px}
+.sec.sub{border-top:1px dashed var(--line);padding:30px 0}
+.sec.sub:last-of-type{padding-bottom:40px}
+.subh{margin:0;width:fit-content;height:fit-content;position:relative;padding-left:20px;font:italic 400 21px/1.2 var(--ser);color:var(--fg)}
+.subh::before{content:"";position:absolute;left:0;top:.62em;width:12px;height:3px;border-radius:2px;background:var(--grad)}
+.body h4{font:400 clamp(22px,2.4vw,28px)/1.2 var(--ser);margin:0 0 14px}
+.body h3{font-size:clamp(26px,3vw,36px);line-height:1.15;margin:0 0 18px}
+.body p{margin:0 0 1em;font-size:17px;line-height:1.7;max-width:38em}
+.body p.big{font-size:21px;line-height:1.5;max-width:30em}
+.stats{display:flex;gap:40px;flex-wrap:wrap;margin:26px 0 8px}
+.stats>div{min-width:0}.stats span:not(.num){display:block;margin-top:4px;font-size:14px;color:var(--mut);max-width:15em}
+.pal{margin:26px 0 8px;max-width:640px}
+.pal .row{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+.pal .lab{flex:none;width:78px;font-size:14px;color:var(--mut)}
+.pal .bar2{flex:1;display:flex;height:44px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.pal i{display:grid;place-items:center;font:500 12px var(--sans);font-style:normal;white-space:nowrap;overflow:hidden}
+.pal p{margin:6px 0 0;font-size:13px;color:var(--mut)}
+.shot{margin:28px 0 0;max-width:760px}.shot.narrow{max-width:480px}.shot.wide{max-width:none}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.steps>div{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--card);transition:.3s;min-width:0}
+.steps>div:hover{transform:translateY(-4px);border-color:var(--acc)}.steps b{color:var(--acc);font-size:13px}.steps h4{margin:6px 0;font-size:17px}.steps p{margin:0;font-size:14px;color:var(--mut)}
+.res{grid-template-columns:repeat(3,1fr)}.res b{display:block;font:400 48px var(--ser);color:var(--fg)}
+.next{display:block;margin:24px 0 64px;padding:36px;border-radius:20px;background:var(--fg);color:var(--bg);text-decoration:none;transition:.3s}
+.next:hover{background:var(--grad);color:#fff}.next h3{font-size:44px}.next small{opacity:.75;font-size:14px}
+
+/* about + contact */
+.ab{display:grid;grid-template-columns:5fr 6fr;gap:56px;padding:40px 0 24px;align-items:start;animation:rise .6s both}
+.ab>*{min-width:0}
+.pt{position:relative;aspect-ratio:4/5;border-radius:24px;overflow:hidden;background:var(--card)}
+.pt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .7s ease}
+.pt .b{opacity:0}
+@media (hover:hover){.pt:hover .b{opacity:1}}.ab p{font-size:18px;color:var(--mut);margin:16px 0 0}.ab p.first{color:var(--fg);font-size:21px}
+.full{margin:6px 0 0;color:var(--mut);font-size:15px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 22px}.tags span,.tags a{border:1px solid var(--line);border-radius:99px;padding:5px 14px;font-size:14px;background:var(--card);color:var(--fg);text-decoration:none}
+.tags a{transition:.25s}.tags a:hover{border-color:var(--acc);color:var(--acc);transform:translateY(-2px)}
+.chips{scroll-margin-top:84px}
+.tst{border-top:1px solid var(--line);padding:48px 0 16px}.tst h2{font-size:clamp(36px,4.6vw,56px);line-height:1.05;margin:0 0 28px}
+.tcar{position:relative}
+.ttrack{position:relative;display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;border-radius:20px}
+.ttrack::-webkit-scrollbar{display:none}
+.ttrack:focus-visible{outline:2px solid var(--acc);outline-offset:4px}
+.tc{box-sizing:border-box;margin:0;flex:0 0 100%;scroll-snap-align:start;min-width:0;display:flex;flex-direction:column;border:1px solid var(--line);background:var(--card);border-radius:20px;padding:34px 38px 28px}
+.tc .kind{align-self:flex-start;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);border:1px solid var(--line);border-radius:99px;padding:3px 10px}
+.tc .qm{display:block;font:400 96px/1.25 var(--ser);margin:6px 0 -46px -.2em;height:auto;padding:0 .2em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tc blockquote{margin:0 0 28px;flex:1}.tc blockquote p{margin:0;font:400 clamp(17px,1.7vw,20px)/1.7 var(--sans);max-width:42em}
+.tc .todo{color:var(--mut);font-style:italic}
+.tc.solo{max-width:820px;flex:none}.tc .tnote{display:block;margin-top:6px;font-size:13px;color:var(--mut)}
+.tlink{color:inherit;text-decoration:none;border-bottom:1.5px solid var(--acc);transition:color .2s,border-color .2s}.tlink:hover{color:var(--acc)}
+.tc .who{border-top:1px solid var(--line);padding-top:16px;font-size:15px;line-height:1.45}.tc .who b{display:block;font-weight:500}.tc .who span{color:var(--mut)}
+.tctl{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:18px}
+.tdots{display:flex;gap:8px;align-items:center}
+.tdots button{width:10px;height:10px;padding:0;border:0;border-radius:99px;background:var(--line);cursor:pointer;transition:width .3s,background .3s}
+.tdots button[aria-current="true"]{width:28px;background:var(--grad)}
+.tdots button:focus-visible,.tar button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.tar{display:flex;align-items:center;gap:12px}.tcount{font-size:14px;color:var(--mut);font-variant-numeric:tabular-nums;margin-right:4px}
+.tar button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:18px;line-height:1;cursor:pointer;transition:border-color .25s,transform .25s,background .25s,color .25s}
+.tar button:hover{border-color:var(--acc);color:var(--acc);transform:translateY(-2px)}
+@media (max-width:760px){.tc{padding:26px 22px 22px}.tc .qm{font-size:76px;margin:4px 0 -36px -.2em}}
+.draftbar{display:flex;width:fit-content;align-items:center;gap:8px;margin:0 0 14px;padding:6px 12px;border:1px dashed var(--acc);border-radius:99px;font-size:13px;color:var(--acc)}.draftbar i{width:7px;height:7px;border-radius:50%;background:var(--acc)}
+.faq{border-top:1px solid var(--line);padding:48px 0 16px}.faq h2{font-size:clamp(36px,4.6vw,56px);line-height:1.05;margin:0 0 28px}
+.faq-list{width:100%}
+.faq-list details{border-top:1px solid var(--line)}.faq-list details:last-child{border-bottom:1px solid var(--line)}
+.faq-list summary{display:flex;justify-content:space-between;align-items:center;gap:20px;cursor:pointer;list-style:none;padding:20px 0;font-size:19px;font-weight:500;line-height:1.35;transition:color .25s}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary:hover{color:var(--acc)}.faq-list summary:focus-visible{outline:2px solid var(--acc);outline-offset:4px}
+.pm{flex:none;position:relative;width:18px;height:18px}
+.pm::before,.pm::after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;margin-top:-1px;background:currentColor;transition:transform .3s}
+.pm::after{transform:rotate(90deg)}
+.faq-list details[open] .pm::after{transform:rotate(0)}
+.ans{padding:0 0 18px;max-width:46em}.ans p{margin:0 0 .9em;color:var(--mut);font-size:16px;line-height:1.7}
+.faq-list details[open] .ans{animation:rise .35s both}
+.more{margin:30px 0 0}.more a{color:var(--fg);text-decoration:none;font-weight:500;font-size:16px;padding-bottom:3px;background:var(--grad) 0 100%/100% 2px no-repeat;transition:color .3s}.more a:hover{color:var(--acc)}
+.body p.todo{color:var(--mut);font-style:italic}
+.books{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;max-width:800px}.books figcaption b{font-weight:500;color:var(--fg)}
+.hobs{display:grid;grid-template-columns:1fr 1fr;gap:26px 40px;list-style:none;margin:0;padding:0;max-width:820px}.hobs li{border-top:1px solid var(--line);padding-top:12px;min-width:0}.hobs b{display:block;font:400 24px/1.2 var(--ser);margin-bottom:4px}.hobs span{color:var(--mut);font-size:16px}
+.gbd{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:820px}
+.gbd>div{position:relative;border:1px solid var(--line);background:var(--card);border-radius:16px;padding:26px 24px 22px;min-width:0;overflow:hidden}
+.gbd>div::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--grad)}
+.gbd>div.bad::before{background:var(--line)}
+.gbd .gk{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-bottom:8px}
+.gbd b{display:block;font:400 26px/1.2 var(--ser);margin-bottom:10px}
+.gbd p{margin:0 0 .6em;font-size:16px;line-height:1.6}.gbd p:last-child{margin:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;max-width:820px;list-style:none;margin:0;padding:0}
+.facts li{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:18px 18px 16px;min-width:0;transition:transform .25s,border-color .25s}
+.facts li:hover{transform:translateY(-3px);border-color:var(--acc)}
+.facts .n{display:block;font:400 34px/1 var(--ser);margin-bottom:8px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.facts p{margin:0;font-size:15.5px;line-height:1.55}
+.body p.todo,.body p.big.todo,.gbd p.todo,.facts p.todo,.hobs .todo{color:var(--mut);font-style:italic}
+.dayph{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px;max-width:760px}.dayph .ph{aspect-ratio:4/5;border-radius:14px}.dayph img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px;display:block;cursor:zoom-in;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}.dayph img:hover{transform:translateY(-4px);box-shadow:0 14px 30px -14px #0006}
+@media (max-width:760px){.hobs,.gbd{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.dayph{gap:10px}}.books figure{margin:0;min-width:0}
+.books{align-items:start}.books img{width:100%;height:auto;display:block;border-radius:4px 12px 12px 4px;box-shadow:0 6px 18px -8px #0006,inset 7px 0 8px -5px #0004;cursor:zoom-in}.books .ph{aspect-ratio:2/3;border-radius:4px 12px 12px 4px;box-shadow:inset 7px 0 8px -5px #0004;text-align:center;padding:0 8px}
+.ab h4{margin:28px 0 0;font-size:14px;font-weight:600;color:var(--mut)}
+.contact{position:relative;margin:110px 0 56px;padding:72px 64px;border-radius:32px;background:var(--grad);color:#15130f;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center}
+.contact>*{min-width:0}
+.contact h2{font-size:clamp(40px,5vw,64px);line-height:1.02;text-wrap:balance}
+.contact p{margin:28px 0 0;max-width:500px;font-size:16.5px;line-height:1.6;color:#15130f}
+.contact .mail{margin-top:16px;font-weight:600;font-size:16px;user-select:all}
+.contact .btn{background:#15130f;color:#fff;border-color:#15130f}.contact .btn:hover{background:#15130f;color:#fff;transform:translateY(-2px)}
+.contact .btn.o{background:transparent;color:#15130f;border-color:rgba(21,19,15,.5)}.contact .btn.o:hover{background:rgba(255,255,255,.28);color:#15130f;border-color:#15130f}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.sel{position:relative;display:inline-block;background:rgba(255,255,255,.85);color:#15130f;padding:0 4px;font-style:normal}
+.sel .hlft,.sel .hrgt{position:absolute;width:3px;background:#15130f}
+.sel .hlft{left:-3px;top:0;bottom:0}.sel .hrgt{right:-3px;top:0;bottom:0}
+.sel .hlft::before,.sel .hrgt::before{content:"";position:absolute;width:13px;height:13px;border-radius:50%;background:#15130f;left:-5px}
+.sel .hlft::before{bottom:-11px}.sel .hrgt::before{top:-11px}
+footer{padding:48px max(24px,env(safe-area-inset-left,0px)) 44px;text-align:center;font-size:13.5px;color:var(--mut)}
+footer .hand{display:block;font-size:32px;line-height:1.2;color:var(--hand);transform:rotate(-2deg);margin-bottom:14px}
+
+/* lightbox */
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:96vh;overflow:visible}
+dialog::backdrop{background:#000d}
+dialog img{display:block;max-width:96vw;max-height:94vh;width:auto;height:auto;object-fit:contain;border-radius:8px;cursor:zoom-out}
+
+@media (max-width:760px){
+.qh,.ab,.contact,.sec{grid-template-columns:1fr;gap:24px}
+.pt{max-width:420px}
+.sec{gap:14px}
+.s6,.s3,.s2{grid-column:span 6;aspect-ratio:4/3}.gal .sp2,.gal .sp3,.gal .sp6{grid-column:span 6}
+.steps,.res,.books{grid-template-columns:1fr 1fr}.cta{flex-direction:column;align-items:flex-start}
+header .bar{padding:8px 8px 8px 18px;gap:10px}.lg{font-size:21px}nav{gap:16px}nav a{font-size:14px}.navcta{display:none}
+.kpis{grid-template-columns:1fr 1fr}.kpis>div:nth-child(odd){border-left:0;padding-left:0}.kpis>div:nth-child(n+3){border-top:1px solid var(--line)}
+.contact{padding:40px 28px}.next{padding:28px}.next h3{font-size:34px}
+}
+@media (max-width:560px){.hide-s{display:none}.pal .lab{width:60px}.pal i{font-size:11px}.stats{gap:28px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-width:400px){nav{gap:12px}nav a{font-size:13.5px}header .bar{padding-left:14px}.lang button{padding:5px 8px}}
+@media (max-width:340px){nav{gap:9px}nav a{font-size:13px}.lang button{padding-left:7px;padding-right:7px}.lg{font-size:19px}.wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}}
+@media (max-width:1080px){
+.reel{height:auto;display:flex;flex-direction:column-reverse;border-radius:28px}
+.stage{position:relative;inset:auto;height:480px}
+.glass{position:static;width:auto;margin:12px;padding:24px 22px 22px}
+.avr{width:120px;height:120px}.avr img{width:112px;height:112px}
+.gtop{gap:10px}.hnote{height:100px}.hnote .hi{left:8px;top:14px;font-size:22px}.hnote svg{left:0;top:38px;width:70px;height:44px}
+.glass h1{font-size:clamp(34px,8vw,47px)}
+.glass{display:flex;flex-direction:column;align-items:flex-start}.glass h1{order:-3;margin:0 0 12px}.glass .gtop{align-self:stretch}.glass .gts,.glass .gbot{align-self:stretch}
+.gbot{padding-top:22px}
+.gbot{flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:16px}.gbot .hand{order:-1;font-size:24px;line-height:1;text-align:left;text-wrap:balance;max-width:min(215px,100%);transform-origin:left center}.seebtn{white-space:nowrap}
+.sc .txt{right:20px;left:20px;bottom:56px;width:auto}.sc .big{font-size:52px}
+.txt2{left:20px;top:26px;width:52%}.txt2 .big{font-size:32px}.txt2 .big.xl{font-size:60px}.txt2 .sub{font-size:13.5px}.txt2 .k{font-size:11px}
+.pn{--s:.62;transform-origin:100% 100%}.fl{left:120px;top:240px;width:520px;gap:10px}
+.pn.a{right:28px;bottom:-60px}.pn.b{display:none}
+.stk{font-size:11.5px;padding:5px 10px;border-radius:10px}.stk i{width:7px;height:7px;margin-right:7px}
+.st1{right:12px;top:16px}.st2{right:22px;top:58px}.st3{right:12px;top:100px}.st4{right:24px;top:142px}
+.rbs{right:auto;left:20px;bottom:22px}
+.strip>div{flex-basis:100%;padding:18px 0;border-left:0}.strip>div+div{border-top:1px solid color-mix(in srgb,var(--fg) 15%,transparent)}
+.strip .disp{font-size:38px}
+.cshead{margin-top:64px}
+}
+
+/* glass (same frosted look as the hero panel) */
+.strip,.kpis,.tst{position:relative;isolation:isolate}
+.strip::before,.kpis::before,.tst::before{content:"";position:absolute;inset:-26px -36px;z-index:-1;pointer-events:none;background:radial-gradient(280px 170px at 10% 35%,rgba(255,90,54,.40),transparent 72%),radial-gradient(340px 190px at 52% 75%,rgba(255,179,71,.42),transparent 72%),radial-gradient(260px 170px at 92% 30%,rgba(255,122,60,.34),transparent 72%);filter:blur(12px)}
+.strip>div,.kpis>div,.tc{background:var(--gl);-webkit-backdrop-filter:blur(22px) saturate(1.45);backdrop-filter:blur(22px) saturate(1.45);border:1px solid var(--glb);box-shadow:0 12px 32px var(--gls),inset 0 1px 0 rgba(255,255,255,.35);border-radius:22px}
+.strip{gap:14px;border:0;margin-top:44px}
+.strip>div,.strip>div:first-child{padding:24px 28px;border:1px solid var(--glb)}
+.kpis{gap:14px;border-top:0;margin-top:48px}
+.kpis>div,.kpis>div+div{padding:24px 24px 22px;border:1px solid var(--glb)}
+.tst{border-top:0}
+.tst::before{inset:20px -36px -10px}
+.tc{border-color:var(--glb)}
+.ov{inset:auto 12px 12px;padding:16px 18px;border-radius:18px;background:rgba(18,16,14,.4);-webkit-backdrop-filter:blur(18px) saturate(1.35);backdrop-filter:blur(18px) saturate(1.35);border:1px solid rgba(255,255,255,.24);box-shadow:0 10px 28px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.18)}
+.contact{margin:90px 0 56px;padding:40px 44px;border-radius:20px;background:var(--fg);color:var(--bg);overflow:visible}
+.cin{display:contents}
+.contact h2{font-size:clamp(34px,4.2vw,50px);line-height:1.05;color:var(--bg)}
+.contact p,.contact .mail{color:var(--bg)}.contact p{margin:20px 0 0;opacity:.82}.contact .mail{opacity:1;margin-top:12px}
+.contact .btn{background:var(--bg);color:var(--fg);border-color:var(--bg)}
+.contact .btn.o{background:transparent;color:var(--bg);border-color:color-mix(in srgb,var(--bg) 40%,transparent)}
+.contact .btn:hover,.contact .btn.o:hover{background:var(--grad);color:#15130f;border-color:transparent;transform:translateY(-2px)}
+.sel{background:var(--grad);color:#15130f}.sel .hlft,.sel .hrgt{background:#ff5a36}.sel .hlft::before,.sel .hrgt::before{background:#ff5a36}
+@media (max-width:1080px){
+.strip>div,.strip>div:first-child,.strip>div+div{flex-basis:100%;padding:18px 22px;border:1px solid var(--glb)}
+.kpis>div,.kpis>div+div,.kpis>div:nth-child(odd),.kpis>div:nth-child(n+3){padding:18px 18px 16px;border:1px solid var(--glb)}
+.contact{padding:30px 24px}
+.ov{inset:auto 10px 10px;padding:14px 16px}
+.strip::before,.kpis::before,.tst::before{inset:-20px -12px}
+}
+@media (prefers-reduced-motion:reduce){.sc.s2{opacity:1!important}}
+</style>
+
+<header><div class="wrap"><div class="bar">
+<a class="logo" href="#home" aria-label="Shannon Lea Silvasen"><span class="lg">Shannon<span>.</span></span></a>
+<nav id="nav"></nav>
+<div class="right"><div class="lang" role="group" aria-label="Sprog / Language"><button type="button" data-l="da" aria-pressed="true">DA</button><button type="button" data-l="en" aria-pressed="false">EN</button></div><a class="navcta" id="navtalk" href="mailto:shannonsilvasen@gmail.com"></a></div>
+</div></div></header>
+<main id="app"></main>
+<footer id="foot"></footer>
+<dialog id="lb" aria-label="Billede / Image"><img alt=""></dialog>
+
+<script>
+const L=(da,en)=>({da,en});
+let lang="da";
+try{const s=localStorage.getItem("lang");if(s==="da"||s==="en")lang=s;else lang=(navigator.language||"da").toLowerCase().startsWith("da")?"da":"en"}catch(e){}
+const T=o=>typeof o==="string"?o:o[lang];
+
+/* ---------- UI texts ---------- */
+const S={
+role:L("Grafisk designer","Graphic designer"),
+title:L("Shannon Lea Silvasen – Grafisk designer","Shannon Lea Silvasen – Graphic designer"),
+navCases:L("Cases","Work"),navAbout:L("Om mig","About"),navContact:L(" & kontakt"," & contact"),
+pill:L("Åben for arbejde for både in-house og bureau","Open to work both in-house and at an agency"),
+h1a:L("Hej, jeg er Shannon. Jeg designer det, folk ","Hi, I'm Shannon. I design what people "),h1b:L("lægger mærke til.","notice."),
+slogan:L("Fra første blik til første klik.","From first glance to first click."),
+skills:L("Annoncekreativer, e-mailkampagner og flows, visuelle identiteter og print. Over 2.000 Meta-annoncekreativer og 500+ e-mailkampagner designet på 3+ år.","Ad creatives, email campaigns and flows, visual identities and print. Over 2,000 Meta ad creatives and 500+ email campaigns designed in 3+ years."),
+placeholder:L("Placeholder","Placeholder"),soon:L("Kommer snart","Coming soon"),myWork:L("Mit arbejde","My work"),moreSoon:L("Flere cases er på vej","More cases are on the way"),allCases:L("Se alle cases","See all cases"),img:L("Billede","Image"),
+back:L("← Alle cases","← All cases"),backOv:L("← Tilbage til overblik","← Back to overview"),
+ctaH:L("Vil du se tankerne bag?","Want to see the thinking behind it?"),ctaP:L("Udfordring, proces og resultat i detaljer.","Challenge, process and results in detail."),ctaB:L("Se hele casen","See the full case"),
+deepTag:L("Dybdegående case","In-depth case"),nextCase:L("Næste case","Next case"),
+rRole:L("Rolle","Role"),rYear:L("År","Year"),rInd:L("Branche","Industry"),rDel:L("Leverancer","Deliverables"),rMkt:L("Marked","Market"),
+chUdf:L("Udfordringen","The challenge"),chTank:L("Tankerne bag","The thinking"),chProc:L("Processen","The process"),chRes:L("Resultatet","The result"),
+tsH:L("Hvad andre siger om mig","What others say about me"),
+tsEmp:L("Tidligere arbejdsgiver","Former employer"),tsCli:L("Kunde","Client"),
+tsQ:L("Her kommer udtalelsen: et par sætninger om, hvordan det er at arbejde sammen med dig, og hvad du har bidraget med.","The testimonial goes here: a few sentences on what it's like to work with you and what you contributed."),
+draftN:L("Udkast: siden er endnu ikke linket fra forsiden","Draft: this page is not linked from the home page yet"),
+tsGo:L("Gå til udtalelse","Go to testimonial"),tsPrev:L("Forrige udtalelse","Previous testimonial"),tsNext:L("Næste udtalelse","Next testimonial"),
+tsN:L("Navn, titel","Name, title"),tsC:L("Virksomhed","Company"),
+aboutTag:L("Om mig","About me"),aboutH:L("Hej, jeg hedder Shannon.","Hi, I'm Shannon."),
+ab1:L("Jeg er grafisk designer med over tre års erfaring fra bureau. Jeg kombinerer strategi og stærkt design til kreativer, der stopper scrollet, og har lavet alt fra annoncer til visuelle identiteter for tøj, smykker, møbler og køkkenredskaber.","I'm a graphic designer with over three years of agency experience. I combine strategy and strong design to create scroll-stopping creatives, and I've done everything from ads to visual identities for clothing, jewellery, furniture and kitchenware brands."),
+abDo:L("Det laver jeg","What I do"),abInd:L("Brancher jeg har arbejdet med","Industries I've worked with"),
+doTags:L("Annoncekreativer|E-mailkampagner & flows|Visuelle identiteter|Print","Ad creatives|Email campaigns & flows|Visual identities|Print"),
+indTags:L("Tøj|Smykker|Møbler|Køkkenredskaber|Nichemarkeder","Clothing|Jewellery|Furniture|Kitchenware|Niche markets"),
+photoAlt:L("Portræt af Shannon","Portrait of Shannon"),
+pf1n:L("2.000+","2,000+"),pf1l:L("Meta-annoncekreativer designet","Meta ad creatives designed"),pf2n:L("3+","3+"),pf2l:L("års erfaring","years of experience"),pf3n:L("500+","500+"),pf3l:L("e-mailkampagner designet","email campaigns designed"),
+adPh:L("Annonce","Ad"),
+emPrev:L("Forrige e-mails","Previous emails"),emNext:L("Næste e-mails","Next emails"),mailsAria:L("E-mailkampagner. Scroll sidelæns for flere.","Email campaigns. Scroll sideways for more."),tzH:L("Annoncekreativer","Ad creatives"),tzP:L("Fire annoncetyper, der performede godt: Offer, USP / Benefit, Native og Lifestyle / Brand.","Four ad types that performed well: Offer, USP / Benefit, Native and Lifestyle / Brand."),tzB:L("Se udvalgte annoncer","See selected ads"),
+faqH:L("Ofte stillede spørgsmål","Frequently asked questions"),
+mLink:L("Mere om mig som person","More about me as a person"),mBack:L("← Om mig & kontakt","← About & contact"),
+mTag:L("Mere om mig","More about me"),mH:L("Et mere personligt blik","A more personal look"),
+mLead:L("Design fylder meget i min hverdag, men det er ikke det hele. Her kan du lære mig lidt bedre at kende.","Design takes up a lot of my days, but it isn't everything. Here you can get to know me a little better."),
+mProto:L("Prototype: de kursiverede tekster er stadig placeholders","Prototype: the italic texts are still placeholders"),
+mOrig:L("Hvornår gik det op for mig, at jeg ville være grafisk designer?","When did I realise I wanted to be a graphic designer?"),
+mOrigT:L("Jeg var syv år gammel og sad med min cornflakes-morgenmad. Jeg kunne ikke få øjnene fra pakken.","I was seven years old, eating my cornflakes, and I couldn't take my eyes off the box."),
+mOrigP:L("Det var nok, fordi jeg var præcis den målgruppe, den var lavet til. Jeg studerede formerne, farverne og brugen af illustrationer og billeder. Dengang kunne jeg ikke sætte ord på, at det var grafisk designer, jeg skulle være. Men jeg tænker tit tilbage på det øjeblik: første gang, jeg tænkte over et design.","Probably because I was exactly the audience it was made for. I studied the shapes, the colours, the way illustrations and photos were used. Back then I couldn't have told you I was going to be a graphic designer. But I often think back to that moment: the first time I ever thought about a design."),
+mMot:L("Hvad der motiverer mig","What motivates me"),
+mMotR:[L("Ros","Praise"),L("Min største motivationsfaktor. Det er simpelt, men det virker. Et enkelt “Godt arbejde!” giver mig et boost til en hel uge, hvor mit personlige mål er at gøre det endnu bedre.","My biggest motivator. It's simple, but it works. A single “Good work!” gives me a boost for a whole week, in which my personal goal is to make it even better.")],
+mMotX:[[L("At gøre nytte","Being useful"),L("Jeg får mest energi af at være til hjælp for andre. Det kan være at løse en kundes problem eller hjælpe et teammedlem videre, når vedkommende sidder fast.","I get the most energy from being of help to others. That might be solving a customer's problem or helping a teammate move forward when they're stuck.")],
+[L("Arbejde med mening","Work that means something"),L("Jeg arbejder bedst, når det jeg laver bidrager til noget jeg tror på. Så har jeg også lyst til at bruge den ekstra tid på detaljerne.","I work best when what I do contributes to something I believe in. Then I also want to spend the extra time on the details.")],
+[L("Nye opgaver og frie tøjler","New tasks and free rein"),L("Jeg bliver motiveret af en ny slags opgave, jeg ikke har erfaring med. Det samme gør frie tøjler til at udnytte min kreativitet.","I get motivated by a new kind of task I have no experience with. The same goes for free rein to use my creativity.")]],
+mGB:L("Mig på en god vs. dårlig dag","Me on a good vs. bad day"),
+mGood:L("På en god dag","On a good day"),mBad:L("På en dårlig dag","On a bad day"),
+mGoodH:L("Omsorgsfuld, opmuntrende og rolig","Caring, encouraging and relaxed"),mBadH:L("Reserveret, stille og afdæmpet","Reserved, quiet and subdued"),
+mGoodT:L("På en god dag har jeg overskud til andre. Jeg er omsorgsfuld og opmuntrende, og jeg deler gerne ud af det, jeg ved, om det er en genvej, en idé eller en ærlig mening om et udkast.","On a good day I have energy to spare for others. I'm caring and encouraging, and I like sharing what I know, whether it's a shortcut, an idea or an honest opinion on a draft."),
+mGoodT2:L("Jeg er tålmodig og afslappet, så der er plads til at lytte, før jeg svarer, og til at lade en idé modne i stedet for at jage den ud af døren.","I'm patient and relaxed, so there's room to listen before I answer, and to let an idea mature instead of rushing it out the door."),
+mBadT:L("På en dårlig dag trækker jeg mig lidt ind i mig selv. Jeg er mere reserveret, siger mindre og fylder mindre i rummet. Jeg kan virke afdæmpet og lidt farveløs.","On a bad day I retreat into myself a little. I'm more reserved, say less and take up less space in the room. I can come across as subdued and a bit colourless."),
+mBadT2:L("Det betyder ikke, at jeg er ligeglad. Jeg skal bare bruge noget tid for mig selv, så er jeg hurtigt tilbage til mit normale.","It doesn't mean I don't care. I just need some time to myself, and I'm quickly back to my normal self."),
+mFun:L("Fun facts","Fun facts"),mFunT:L("Skriv en fun fact om dig selv her.","Write a fun fact about yourself here."),
+mFunR:[L("Jeg er født i Belgien og opvokset i Grønland.","I was born in Belgium and grew up in Greenland."),L("Jeg samler på krystaller.","I collect crystals."),L("Det første, jeg designede, var en dørhænger.","The first thing I designed was a door hanger."),L("Jeg troede aldrig, det ville ske, men jeg har brugt Comic Sans i et design. Helt seriøst. Det var selvfølgelig til et comic-style design.","I never thought it would happen, but I've used Comic Sans in a design. Completely seriously. It was for a comic-style design, of course."),L("Jeg elsker farver, men går nærmest kun i sort tøj.","I love colour, but I almost only wear black."),L("Min yndlingssæson er efterår.","My favourite season is autumn.")],
+mDay:L("Hverdagen","Day to day"),mDayP:L("Der er intet bedre end en rolig og langsom lørdag morgen, hvor jeg har tid til at kræse om en lækker morgenmad, drikke min morgenkaffe og læse i en bog. Med hyggelig lo-fi-musik i baggrunden.","There's nothing better than a calm, slow Saturday morning when I have time to treat myself to a lovely breakfast, drink my morning coffee and read a book. With cosy lo-fi music in the background."),mPhoto:L("Billede fra hverdagen","Everyday photo"),
+mHob:L("Hobbyer","Hobbies"),mHobP:L("Skriv kort om, hvad du bruger din fritid på.","Write briefly about how you spend your free time."),
+mBooks:L("Yndlings designbøger","Favourite design books"),mBooksP:L("Fortæl, hvilke designbøger der har formet dig, og hvorfor.","Tell us which design books have shaped you, and why."),
+mCover:L("Bogforside","Book cover"),mBookT:L("Bogtitel","Book title"),mBookA:L("Forfatter","Author"),
+cH:L("Kunne vi være et godt match?","Could we be a good match?"),cP:L("Du er velkommen til at skrive, også selvom du ikke har et opslag ude. Jeg læser alt.","Feel free to write, even if you don't have a job posting out. I read everything."),
+cMail:L("Skriv til mig","Write to me"),cCV:L("Download CV","Download CV"),/* CV-knappen er fjernet midlertidigt: sæt <a class="btn o" href="cv.pdf">${T(S.cCV)}</a> ind igen i kontakt-sektionen, når CV-PDF'en er klar */cLI:L("LinkedIn","LinkedIn"),
+navTalk:L("Lad os snakke","Let's talk"),thanks:L("tak fordi du kiggede forbi ♡","thanks for stopping by ♡"),
+hHi:L("hej, det er mig!","hi, it's me!"),hLine2:L("fra første blik<br>til første klik","from first glance<br>to first click"),
+pillShort:L("Åben for arbejde · in-house og bureau","Open to work · in-house and agency"),
+h1i:L("Jeg designer det,","I design what"),h1m:L(" folk ","people "),h1c:L("lægger","notice"),h1e:L(" mærke til.","."),
+heroP:L("Annoncekreativer, e-mailkampagner og flows, visuelle identiteter og print.","Ad creatives, email campaigns and flows, visual identities and print."),
+seeCases:L("Se cases","See work"),
+s1k:L("Case · Annoncer, e-mail & flows","Case · Ads, email & flows"),
+s2k:L("Meta-annoncer","Meta ads"),s2t:L("annoncekreativer designet på 3+ år","ad creatives designed in 3+ years"),
+s3k:L("E-mail & flows","Email & flows"),s3h1:L("Fra første blik til ","From first glance to "),s3h2:L("første klik","first click"),s3t:L("500+ e-mailkampagner og automatiserede flows i Klaviyo.","500+ email campaigns and automated flows in Klaviyo."),
+s4k:L("Visuel identitet","Visual identity"),s4h1:L("Fra idé til ","From idea to "),s4h2:L("færdigt udtryk","finished look"),s4t:L("Logo, farver, typografi og kommunikation.","Logo, colours, typography and communication."),
+stk1:L("Meta-annoncer","Meta ads"),stk2:L("E-mail & flows","Email & flows"),stk3:L("Visuel identitet","Visual identity"),stk4:L("Print","Print"),
+st1n:L("3<em>+</em> år","3<em>+</em> years"),st1l:L("som grafisk designer","as a graphic designer"),
+st2n:L("2.000<em>+</em>","2,000<em>+</em>"),st2l:L("Meta-annoncekreativer","Meta ad creatives"),
+st3n:L("500<em>+</em>","500<em>+</em>"),st3l:L("e-mailkampagner designet","email campaigns designed"),
+casesH1:L("Udvalgte","Selected"),casesH2:L("cases","work"),
+cH1:L("Kunne vi være","Could we be"),cH2:L(" et "," a "),cH3:L("godt match?","good match?"),
+foot:L("© 2026 Shannon Lea Silvasen.","© 2026 Shannon Lea Silvasen.")
+};
+const F=[["alle",L("Alle","All")],["annonce",L("Annoncer","Ads")],["email",L("E-mail & flows","Email & flows")],["identitet",L("Visuel identitet","Visual identity")],["print",L("Print","Print")]];
+const STEPS=[[L("Research","Research"),L("Brand, målgruppe og konkurrenter kortlægges.","Brand, audience and competitors are mapped.")],[L("Skitser","Sketches"),L("Hurtige idéer og retninger testes.","Quick ideas and directions are tested.")],[L("Design","Design"),L("Den valgte retning formes og finpudses.","The chosen direction is shaped and refined.")],[L("Levering","Delivery"),L("Filer klargøres og overdrages.","Files are prepared and handed over.")]];
+
+/* ---------- Cases ---------- */
+const std=(c)=>[[S.rRole,c.r],[S.rYear,c.y],[S.rInd,c.k],[S.rDel,c.l]];
+const C=[
+{id:"kim-denzler",t:"Kim Denzler",real:true,c:["annonce","email"],cl:L("Annoncer, e-mail & flows","Ads, email & flows"),
+ cover:"img/kim-cover.webp",k:L("Undertøj","Underwear"),
+ hv:{h:L("Annoncer og e-mailkampagner/flows","Ads and email campaigns/flows"),p:L("Et svensk undertøjsbrand","A Swedish underwear brand"),b:L("Se casen","See the case")},
+ kort:L("Et svensk premiumbrand i lyocell: ultrablødt, åndbart og med en unikt designet linning og syning. Jeg har stået for at lave annoncekreativer, e-mailkampagner og automatiserede email flows.","A Swedish premium brand in lyocell: ultra-soft, breathable and with a uniquely designed waistband and seams. I've been responsible for creating ad creatives, email campaigns and automated email flows."),
+ meta:[[S.rRole,L("Grafisk designer","Graphic designer")],[S.rInd,L("Undertøj","Underwear")],[S.rMkt,L("Sverige","Sweden")],[S.rDel,L("Annoncekreativer, e-mailkampagner, flows","Ad creatives, email campaigns, flows")]],
+ kpis:[[L("€14.288","€14,288"),L("attribueret omsætning fra 12 evergreen-kampagner","attributed revenue from 12 evergreen campaigns")],[L("3,40 %","3.40%"),L("gennemsnitlig CTR på salgskampagner","average CTR across sale campaigns")],[L("5,04 %","5.04%"),L("CTR på den bedste kampagne","CTR on the best-performing campaign")],[L("2,23 %","2.23%"),L("gennemsnitlig CTR på tekstbaserede mails","average CTR on text-based emails")]],
+ credit:L("Udført i mit arbejde hos Growmore.","Created during my time at Growmore."),
+ note:L("I branchen regnes en CTR over 2 % for stærk.","In the industry, a CTR above 2% is considered strong."),
+ shots:[
+  {src:"img/kim-evergreen.webp",w:1417,h:1772,cls:"sp2",alt:L("Fire evergreen-mails til Kim Denzler med overvejende hvid baggrund","Four evergreen emails for Kim Denzler with a mostly white base"),cap:L("Evergreen: hvid dominerer, blød salgstilgang","Evergreen: white leads, soft-sell approach")},
+  {src:"img/kim-salg.webp",w:1417,h:1772,cls:"sp2",alt:L("Fire salgsmails til Kim Denzler med overvejende sort baggrund","Four sale emails for Kim Denzler with a mostly black base"),cap:L("Salgskampagner: sort dominerer, budskabet forstås på 1 sekund","Sale campaigns: black leads, the message lands in 1 second")},
+  {src:"img/kim-tekst.webp",w:1417,h:1772,cls:"sp2",alt:L("Tre tekstbaserede mails til Kim Denzler på gul baggrund","Three text-based emails for Kim Denzler on a yellow background"),cap:L("Tekstbaserede mails: minimalt design, personlig tone","Text-based emails: minimal design, personal tone")}],
+ hl:[L("Ét løfte. ","One promise. "),L("Fortalt i annoncer, mails og flows.","Told through ads, emails and flows.")],
+ sections:[
+  {brand:true,h:L("Brandet","The brand"),pull:L("Svensk kvalitet, tænkt i hver eneste detalje.","Swedish quality, designed in every detail."),chips:[L("Svensk premiumbrand","Swedish premium brand"),L("Lyocell: blødt og åndbart","Lyocell: soft and breathable"),L("Unik linning og syning","Unique waistband and seams")],p:[
+   L("Kim Denzler er et svensk premiumbrand, hvis løfte er kvalitet i hver detalje. Undertøjet er lavet af lyocell, et ultrablødt og åndbart stof, og har en unikt designet linning og syning, der fjerner behovet for hele tiden at justere.","Kim Denzler is a Swedish premium brand whose promise is quality in every detail. The underwear is made from lyocell, an ultra-soft, breathable fabric, and features a uniquely designed waistband and seam construction that eliminates the constant need to adjust."),
+   L("Brandet er personligt, kvalitetsdrevet og har en tydelig identitet, og det kræver marketing, der afspejler de samme værdier. Mit arbejde dækker hele setuppet: annoncekreativer, e-mailkampagner og automatiserede flows, alt sammen designet til at kommunikere produktets fordele i et udtryk, som brandet fortjener.","The brand is personal, quality-driven, and has a distinct identity, which demands marketing that reflects those same values. My work covers the complete setup: ad creatives, email campaigns, and automated flows, all designed to communicate the product's benefits through an expression the brand truly deserves.")]},
+  {h:L("Annoncekreativer","Ad creatives"),tag:L("Fire annoncetyper, der performede godt.","Four ad types that performed well."),p:[
+   L("Da vi startede på Kim Denzler, fandtes der ingen samlet data om, hvad der virkede. Derfor testede vi mange forskellige annoncer og vinkler af for at samle den viden. Det var disse fire typer, vi fandt ud af performede godt, og hver af dem har sin egen rolle i mødet med kunden.","When we started on Kim Denzler, there was no consolidated data on what worked. So we tested many different ads and angles to build that knowledge. These four types are the ones we found performed well, and each has its own role in meeting the customer."),
+   L("<b>Offer.</b> Tilbuddet i front. Tydelige priser, koder og bundles gør det nemt at se, hvad man får, og hvorfor det er nu, man skal handle. Det gør dem stærke nederst i tragten (BOF), hvor de giver det sidste skub.","<b>Offer.</b> The deal up front. Clear prices, codes and bundles make it easy to see what you get and why now is the time to buy. That makes them strong at the bottom of the funnel (BOF), where they give the final push."),
+   L("<b>USP / Benefit.</b> Ét budskab ad gangen om, hvad der gør produktet anderledes: lyocell, blødhed, åndbarhed og den unikke syning, vist i detaljen eller med få, skarpe ord. Passer til midten af tragten (MOF), hvor kunden sammenligner og skal overbevises.","<b>USP / Benefit.</b> One message at a time about what makes the product different: lyocell, softness, breathability and the unique seams, shown in close-up or in a few sharp words. Suited to the middle of the funnel (MOF), where the customer is comparing and needs convincing."),
+   L("<b>Native.</b> Annoncer, der ligner indhold fra feedet: spejlselfies, noteapp-skærmbilleder og tekst oven på billedet. De føles som en anbefaling fra en ven frem for en reklame. Passer til toppen af tragten (TOF), hvor man møder nye kunder, der ikke kender brandet endnu.","<b>Native.</b> Ads that look like content from the feed: mirror selfies, notes-app screenshots and text over the image. They feel like a recommendation from a friend rather than an ad. Suited to the top of the funnel (TOF), reaching new customers who don't know the brand yet."),
+   L("<b>Lifestyle / Brand.</b> Stemning og identitet frem for pris. Stærke billeder, en stram sort/hvid stil og logoet i bunden gør brandet genkendeligt, før man overhovedet har læst et ord. Passer også til toppen af tragten (TOF), hvor målet er at skabe kendskab og tillid.","<b>Lifestyle / Brand.</b> Mood and identity over price. Strong imagery, a tight black-and-white style and the logo at the bottom make the brand recognisable before you have read a single word. Also suited to the top of the funnel (TOF), where the goal is awareness and trust.")],wall:true},
+ {h:L("E-mailkampagner","Email campaigns"),tag:L("Hvid skaber tillid. Sort driver omsætning.","White builds trust. Black drives revenue."),p:[
+   L("To til tre mails lander i abonnenternes indbakke hver uge. De fleste er evergreen-kampagner med en blød salgstilgang, suppleret af salgskampagner, der spænder fra mini-udsalg til større sæsontilbud.","Two to three emails land in subscribers' inboxes every week. Most are evergreen campaigns with a soft-sell approach, complemented by promotional campaigns ranging from mini sales to larger seasonal offers.")]},
+  {sub:true,h:L("Evergreen","Evergreen"),tag:L("Blød på salget. Skarp på budskabet.","Soft on the sale. Sharp on the message."),p:[
+   L("Evergreen-kampagner er rygraden i e-mailstrategien. Målet er ikke at presse et køb igennem, men gradvist føre kunden hen til erkendelsen: „Det her har jeg faktisk brug for.“ Hver kampagne har én tydelig vinkel, fx funktionelle fordele, os-mod-dem-sammenligninger, smertepunkter, produktfokus eller social proof.","Evergreen campaigns form the backbone of the email strategy. The goal isn't to force a purchase but to gradually guide customers toward the realization: “I actually need this.” Each campaign focuses on one clear angle, such as functional benefits, us-vs.-them comparisons, pain points, product spotlights, or social proof."),
+   L("Da vi startede med begrænset historisk data, byggede vi strategien på grundig markeds- og konkurrentresearch og testede systematisk alle relevante budskabsvinkler. Performancedata gjorde det bagefter muligt at satse mere på det, der fungerede bedst, og det afslørede reelle, brandspecifikke kundeindsigter.","Since we started with limited historical data, we based our strategy on thorough market and competitor research, systematically testing every relevant messaging angle. Performance data then allowed us to double down on what resonated most, ultimately uncovering genuine, brand-specific customer insights."),
+   L("Visuelt er kampagnerne opbygget i tydelige sektioner, der er nemme at skimme, med en tone der er sjov, kreativ og nærværende, præcis som brandet kalder på.","Visually, the campaigns are structured into clear, easy-to-scan sections with a tone that's fun, creative, and relatable, exactly what the brand calls for.")],
+   stats:[[L("€14.288","€14,288"),L("attribueret omsætning fra de 12 evergreen-kampagner samlet","attributed revenue from the 12 evergreen campaigns combined")]],shot:0},
+  {sub:true,h:L("Salgskampagner","Sale campaigns"),tag:L("Kunden forstår budskabet på 1 sekund.","The customer understands the message within 1 second."),p:[
+   L("Salgskampagner har et markant anderledes udseende end evergreen-mails, men holder sig altid inden for brandets visuelle retningslinjer. Nøglen er en bevidst brug af 60-30-10-farveregelen. Hvor evergreen-mails bruger hvid (60 %), sort (30 %) og gul (10 %), vender salgsmails paletten om, så sort bliver de dominerende 60 %.","Sale campaigns have a distinctly different look from evergreen emails while always staying within the brand's visual guidelines. The key lies in a deliberate application of the 60-30-10 color rule. Where evergreen emails use white (60%), black (30%), and yellow (10%), sale emails reverse the palette, making black the dominant 60%."),
+   L("Det er med vilje. Over tid lærer kunderne, hvad en sortdomineret mail betyder. Når forventningen først er etableret, forstås budskabet, før de overhovedet begynder at scrolle. Samtidig giver den mørkere palet en mere premium og eksklusiv følelse, der løfter salgskampagnerne op over de ugentlige evergreen-mails.","This is intentional. Over time, customers learn what a black-dominated email represents. Once that expectation has been established, the message is understood before they even begin scrolling. At the same time, the darker palette creates a more premium, exclusive feel that elevates sale campaigns above the weekly evergreen emails."),
+   L("Resultaterne taler for sig selv: en gennemsnitlig CTR på 3,40 % på tværs af alle salgskampagner i en branche, hvor alt over 2 % regnes for stærkt. Den bedst performende kampagne nåede en imponerende CTR på 5,04 %.","The results speak for themselves: an average 3.40% CTR across all sale campaigns, in an industry where anything above 2% is considered strong. The best-performing campaign reached an impressive 5.04% CTR.")],
+   pal:true,stats:[[L("3,40 %","3.40%"),L("gennemsnitlig CTR på tværs af alle salgskampagner","average CTR across all sale campaigns")],[L("5,04 %","5.04%"),L("CTR på den bedste kampagne","CTR on the best campaign")]],shot:1},
+  {sub:true,h:L("Tekstbaserede mails","Text-based emails"),tag:L("Minimalt design. Maksimal effekt.","Minimal design. Maximum impact."),p:[
+   L("Strategien har også et tredje format: den tekstbaserede mail. Minimalt billedmateriale, næsten ingen grafik, kun ord. Det er helt bevidst. Tekstmails skiller sig markant ud i en overfyldt indbakke, og den personlige tone, skrevet som om stifteren selv henvender sig direkte, skaber en autenticitet, der er svær at genskabe med design alene.","The strategy also includes a third format: the text-based email. Minimal imagery, almost no graphics, just words. This is entirely intentional. Text emails stand out dramatically in a crowded inbox, while their personal tone, written as if the founder is reaching out directly, creates a level of authenticity that's difficult to replicate through design alone."),
+   L("Uden visuelle distraktioner er budskabet øjeblikkeligt klart, og resultaterne viser det. Disse mails opnåede en gennemsnitlig CTR på 2,23 %, og det er komfortabelt over branchens benchmark, selvom de næsten ikke bruger designelementer. Det er et bevis på, at den samlede strategi fungerer som et sammenhængende system.","Without visual distractions, the message is instantly clear, and the performance reflects it. These emails achieved an average 2.23% CTR, comfortably outperforming the industry benchmark despite relying on almost no design elements. It's proof that the overall strategy works as a cohesive system."),
+   L("Disse mails bruges strategisk, enten til mini-salgskampagner eller som den sidste mail med tidspres, der konverterer de kunder, der stadig er i tvivl.","These emails are used strategically, either for mini-sale campaigns or as the final urgency email that converts customers who are still on the fence.")],
+   stats:[[L("2,23 %","2.23%"),L("gennemsnitlig CTR på tekstbaserede mails","average CTR on text-based emails")]],shot:2},
+  {sub:true,soon:true,h:L("Flows","Flows"),tag:L("Automatiserede e-mails, der arbejder i baggrunden.","Automated emails working in the background."),p:[
+   L("Kim Denzlers e-mailflows lægges op her, så snart de er klar.","Kim Denzler's email flows will be added here as soon as they are ready.")]}
+ ]}
+];
+C.forEach(c=>{if(!c.meta)c.meta=std(c)});
+
+/* ---------- Render helpers ---------- */
+const $=s=>document.querySelector(s),app=$("#app"),get=id=>C.find(c=>c.id===id)||(typeof D!=="undefined"?D.find(c=>c.id===id):null);
+const ph=(h,i,cls="",label)=>`<div class="ph ${cls}" style="--h:${(h+i*24)%360};animation-delay:${i*80}ms"><span>${label||T(S.img)+" "+(i+1)}</span></div>`;
+const img=(s,lazy=true)=>`<img data-zoom src="${s.src}" width="${s.w}" height="${s.h}" alt="${T(s.alt)}"${lazy?' loading="lazy"':""}>`;
+
+const EMW={"kim-denzler":"Denzler","den-sidste-flaske":"Flaske","cc-flowery":"Flowery","stafet-bronderslev":"Brønderslev","mid-century-modern-gal":"Modern Gal","mace-by-amalie":"by Amalie","bloom-burst-confetti":"Confetti"};
+const tEm=c=>{const e=EMW[c.id];return e&&c.t.endsWith(e)?c.t.slice(0,-e.length)+"<em>"+e+"</em>":c.t};
+const card=(c,i,fl="alle")=>`<a class="card${fl==="alle"?" big":""}" data-c="${c.c.join(" ")}"${fl!=="alle"&&!c.c.includes(fl)?" hidden":""} style="--i:${i}" href="#case-${c.id}">${c.cover?`<img class="cv" src="${c.cover}" alt="" width="800" height="1000">`:ph(c.h,0)+`<span class="badge">${T(S.placeholder)}</span>`}${c.hv?`<div class="hv"><div class="hv-in"><h4>${T(c.hv.h)}</h4><p>${T(c.hv.p)}</p><span class="hv-b">${T(c.hv.b)}</span></div></div>`:""}<div class="ov"><div><small>${T(c.cl)}</small><h3>${tEm(c)}</h3></div><div class="arr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div></div></a>`;
+
+const MJ_URL="https://www.mathildedesign.dk/";
+const mj=()=>MJ_URL?`<a class="tlink" href="${MJ_URL}" target="_blank" rel="noopener">Mathilde Jakobsen</a>`:"Mathilde Jakobsen";
+const TQ={pre:L("Ud fra vores løse oplæg fangede de lynhurtigt, hvad vi ønskede og fremkom med en komplet designlinje. Selvom opgaven er løst på frivillig basis, har de begge – fra start til slut – ageret top professionelt i tilgangen til opgaven. Det har virkelig været en fornøjelse at samarbejde med Shannon Silvasen og ","Based on our loose brief, they quickly grasped what we wanted and came up with a complete design line. Even though the task was done on a voluntary basis, the two of them – from start to finish – acted in a thoroughly professional way in how they approached the task. It has been a real pleasure working with Shannon Silvasen and "),
+ post:L(", og de får både stort klap på skulderen, samt vores varmeste anbefaling.",", and they receive both a big pat on the back and our warmest recommendation."),
+ who:"Tina Vedel",co:"Stafet for Livet",note:L("","Translated from Danish")};
+const TQ2={q:L("Shannon blev hurtigt en integreret del af vores team og viste en eksemplarisk evne til at lære og udvikle sig inden for grafisk design. Uanset opgaven, fra nye brandingkoncepter til udvikling af nyt og eksisterende print- og digitalt materiale, viste Shannon konsekvent vilje til at lykkes og levere resultater af høj kvalitet. [...] Hendes sans for detaljen og drive til at skabe fremragende materiale gjorde hende til en kæmpe gevinst for min virksomhed.","Shannon quickly became an integral part of our team and showed an exemplary capacity to learn and grow within the field of graphic design. No matter the assignment, from creating new branding concepts to assisting in the development of new and existing print and digital collateral, Shannon consistently demonstrated a willingness to succeed and deliver, with quality results. [...] Her attention to detail and drive to produce excellent collateral made her a tremendous asset to my organization."),
+ who:"Michelle Juel Larsen",co:"CEO, Agensa",note:L("Uddrag af anbefalingsbrev, oversat fra engelsk","Excerpt from a letter of recommendation")};
+const SOON=[
+ {id:"den-sidste-flaske",t:"Den Sidste Flaske",c:["annonce"],k:L("Vin","Wine"),co:L("Danmark","Denmark"),d:L("Populær online vinhandel","Popular online wine shop"),w:L("Annoncekreativer","Ad creatives")},
+ {id:"charme",t:"Charmé",c:["annonce","email"],k:L("Undertøj","Underwear"),co:L("Rumænien","Romania"),d:L("Undertøj til kvinder","Women's underwear"),w:L("Annoncekreativer og e-mailkampagner","Ad creatives and email campaigns")},
+ {id:"swirly",t:"Swirly",c:["annonce"],k:L("Baby","Baby"),co:L("Danmark","Denmark"),d:L("Alt til baby, der gør hverdagen nemmere","Everything for baby to make everyday life easier"),w:L("Annoncekreativer","Ad creatives")},
+ {id:"mid-century-modern-gal",t:"Mid Century Modern Gal",c:["email","annonce"],k:L("Boligindretning","Home decor"),co:L("USA","USA"),d:L("Decor og accessories i mid-century modern-stil","Decor and accessories in a mid-century modern style"),w:L("E-mailkampagner og annoncekreativer","Email campaigns and ad creatives")},
+ {id:"youandwine",t:"Youandwine",c:["email"],k:L("Vin","Wine"),co:L("Danmark","Denmark"),d:L("Vinbrand","Wine brand"),w:L("E-mailkampagner og organisk SoMe-indhold","Email campaigns and organic social media content")},
+ {id:"mace-by-amalie",t:"Mace by Amalie",c:["annonce","email"],k:L("Tøj","Clothing"),co:L("Danmark","Denmark"),d:L("Tøjbrand","Clothing brand"),w:L("Annoncekreativer og e-mailkampagner","Ad creatives and email campaigns")}];
+
+
+const D=[{id:"soner",t:"SÖNER",real:true,c:["annonce","email"],cl:L("Annoncer & e-mail","Ads & email"),cover:"img/soner-cover.webp",k:L("Ure","Watches"),
+ hv:{h:L("Annoncer og e-mailkampagner","Ads and email campaigns"),p:L("Et svensk urbrand","A Swedish watch brand"),b:L("Se casen","See the case")},
+ kort:L("Et svensk brand, der sælger eksklusive firkantede ure. Jeg har lavet annoncekreativer og e-mailkampagner.","A Swedish brand selling exclusive square watches. I made ad creatives and email campaigns."),
+ meta:[[S.rRole,L("Grafisk designer","Graphic designer")],[S.rInd,L("Ure","Watches")],[S.rMkt,L("Sverige","Sweden")],[S.rDel,L("Annoncekreativer og e-mailkampagner","Ad creatives and email campaigns")]],
+ tzN:2,tzP:L("Syv spor: award og social proof, design, værdi, livsstil, rektangulær mod den runde norm, bestsellere samt lancering og limited edition.","Seven tracks: award and social proof, design, value, lifestyle, rectangular vs. the round norm, bestsellers, and launches and limited edition."),
+ shots:[
+  {src:"img/soner-mails-1.webp",w:1417,h:1772,cls:"sp2",alt:L("Tre SÖNER-mails: Featured Picks, størrelsesguide til rektangulære ure og Nostalgia-forsalg","Three SÖNER emails: Featured Picks, a rectangular watch sizing guide and the Nostalgia pre-order"),cap:L("Featured picks, størrelsesguide og Nostalgia-forsalg","Featured picks, sizing guide and the Nostalgia pre-order")},
+  {src:"img/soner-mails-2.webp",w:1100,h:1375,cls:"sp2",alt:L("Tre SÖNER-mails: Nostalgia Limited Edition, videoreview af Nostalgia Paris og de rektangulære uris historie","Three SÖNER emails: Nostalgia Limited Edition, a video review of Nostalgia Paris and the history of rectangular watches"),cap:L("Nostalgia Limited Edition, videoreview og rektangulære uris historie","Nostalgia Limited Edition, the video review and the history of rectangular watches")},
+  {src:"img/soner-mails-3.webp",w:1100,h:1375,cls:"sp2",alt:L("Tre SÖNER-mails: Momentum Astoria, The SÖNER Tank og Three Brands, One Geometry","Three SÖNER emails: Momentum Astoria, The SÖNER Tank and Three Brands, One Geometry"),cap:L("Momentum Astoria, The SÖNER Tank og Three Brands, One Geometry","Momentum Astoria, The SÖNER Tank and Three Brands, One Geometry")}],
+ hl:[L("Et dyrt ur kræver ","An expensive watch takes "),L("tid, viden, tillid og følelsen af at høre til.","time, knowledge, trust and the feeling of belonging.")],
+ credit:L("Udført i mit arbejde hos Growmore.","Created during my time at Growmore."),
+ sections:[
+  {brand:true,h:L("Brandet","The brand"),pull:L("Verdens eneste brand dedikeret til rektangulære ure","The World's Only Brand Dedicated to Rectangular Watches"),chips:[L("Svensk urbrand","Swedish watch brand"),L("Firkantede ure","Square watches"),L("German Design Award 2026","German Design Award 2026"),L("Følelsen af at høre til","The feeling of belonging")],p:[
+   L("SÖNER er et svensk brand, der sælger eksklusive, firkantede ure. De bryder med den runde norm og har vundet German Design Award 2026 for deres design.","SÖNER is a Swedish brand selling exclusive, square watches. They break with the round norm and won the German Design Award 2026 for their design."),
+   L("Et dyrt ur er en stor beslutning, og kunden vil gerne have tid, viden og tillid, før de køber. Det kræver marketing, der tager sig tid til at forklare og samtidig ser lige så gennemarbejdet ud som urene. Men et SÖNER-ur er ikke kun et ur. Det er følelsen af at være en del af et fællesskab og en livsstil: at høre til blandt dem, der vælger det firkantede, det gennemtænkte og det, der skiller sig ud. Det er den følelse, kommunikationen skal bygge. Mit arbejde dækker annoncekreativer og e-mailkampagner.","An expensive watch is a big decision, and the customer wants time, knowledge and trust before buying. That calls for marketing that takes the time to explain while looking as considered as the watches. But a SÖNER is more than a watch. It is the feeling of being part of a community and a lifestyle: belonging among those who choose the square, the considered and the one that stands out. That is the feeling the communication sets out to build. My work covers ad creatives and email campaigns.")]},
+  {h:L("Annoncekreativer","Ad creatives"),tag:L("Følelsen af at høre til performede bedst.","The feeling of belonging performed best."),wall:true,p:[
+   L("SÖNER sælger dyre ure, så annoncerne skulle gøre mere end at vise et produkt. Jeg lavede dem i syv spor, hvor hvert spor tager en tvivl eller en barriere væk, og tilsammen dækker de hele tragten.","SÖNER sells expensive watches, so the ads had to do more than show a product. I made them in seven tracks, where each track removes a doubt or a barrier, and together they cover the whole funnel."),
+   L("<b>Livsstil og rektangulær mod den runde norm.</b> Her sælger annoncerne en identitet frem for et ur, med budskaber som „For the 2% who reject the ordinary“ og „Defy the round norm“. De passer til toppen af tragten (TOF), hvor man møder nye kunder, der ikke kender brandet endnu, og giver dem følelsen af at høre til blandt dem, der vælger noget andet. Disse havde vi stor succes med på casen.","<b>Lifestyle and rectangular vs. the round norm.</b> Here the ads sell an identity rather than a watch, with messages like “For the 2% who reject the ordinary” and “Defy the round norm”. They suit the top of the funnel (TOF), where you meet new customers who don't know the brand yet, and give them the feeling of belonging among those who choose something different. We had great success with these on the case."),
+   L("<b>Design og håndværk, værdi for pengene samt award og social proof.</b> Midt i tragten (MOF) sammenligner kunden og skal overbevises. Her viser annoncerne kvaliteten, begrunder prisen og skaber tillid gennem German Design Award og kundeanmeldelser.","<b>Design and craftsmanship, value for money, and award and social proof.</b> In the middle of the funnel (MOF), the customer compares and needs to be convinced. Here the ads show the quality, justify the price and build trust through the German Design Award and customer reviews."),
+   L("<b>Bestsellere samt lancering og limited edition.</b> Nederst i tragten (BOF) giver annoncerne det sidste skub. Bestsellere viser, hvad andre har valgt, og lanceringer i begrænset antal, som „Only 100 pieces per dial“, giver en grund til at handle nu.","<b>Bestsellers, and launches and limited edition.</b> At the bottom of the funnel (BOF), the ads give the final push. Bestsellers show what others have chosen, and launches in limited numbers, like “Only 100 pieces per dial”, give a reason to buy now.")]},
+
+{h:L("E-mailstrategi","Email strategy"),tag:L("Brand og fællesskab frem for hurtigt salg","Brand and community over a quick sale"),p:[
+   L("SÖNER sælger dyre, firkantede ure. Det er en stor beslutning, og kunden vil gerne have tid til at tænke over den.","SÖNER sells expensive, square watches. It's a big decision, and the customer wants time to think it over."),
+   L("Derfor var formålet med e-mails ikke hurtigt salg. De skulle bygge brand, dele viden og skabe et fællesskab. Kunden skulle føle sig godt informeret til at træffe den rigtige beslutning uden at blive overvældet, og samtidig mærke tillid og en fornemmelse af at høre til en livsstil.","So the purpose of the emails wasn't a quick sale. They were there to build the brand, share knowledge and create a community. The customer should feel well informed enough to make the right decision without being overwhelmed, while also feeling trust and a sense of belonging to a lifestyle."),
+   L("Det er derfor, mailsene handler om blogs, bogen og brandets benefits og features frem for hurtige salgsbudskaber.","That's why the emails are about blogs, the book and the brand's benefits and features rather than quick sales messages.")]},
+  {h:L("E‑mailkampagner","Email campaigns"),mails:true,p:[
+   L("Ni af SÖNER-mailsene, vist tre ad gangen. Klik på et billede for at se det stort.","Nine of the SÖNER emails, shown three at a time. Click an image to see it larger.")]}]},
+{id:"stafet-bronderslev",t:"Stafet for Livet Brønderslev",real:true,c:["print"],cl:L("Print","Print"),cover:"img/stafet-cover.webp",k:L("Frivillig organisation","Volunteer organisation"),
+ hv:{h:L("Print og grafisk design","Print and graphic design"),p:L("Frivilligt drevet organisation under Kræftens Bekæmpelse","Volunteer-run organisation under the Danish Cancer Society"),b:L("Se casen","See the case")},
+ credit:L("Lavet sammen med designer "+mj(),"Made together with designer "+mj()),stack:true,aria:L("Printmaterialer. Scroll sidelæns for flere.","Print materials. Scroll sideways for more."),
+ kort:L("En frivilligt drevet organisation under Kræftens Bekæmpelse. Jeg har lavet al grafik til Stafet for Livet Brønderslev 2024: beachflag, roll-ups, program, sanghæfte og parkkort. Alt sammen som 100 % frivilligt arbejde.","A volunteer-run organisation under the Danish Cancer Society. I made all the graphic work for Stafet for Livet Brønderslev 2024: beach flags, roll-ups, a programme, a songbook and a park map. All of it as 100% volunteer work."),
+ meta:[[S.rRole,L("Grafisk designer","Graphic designer")],[S.rInd,L("Frivillig organisation","Volunteer organisation")],[S.rMkt,L("Danmark","Denmark")],[S.rDel,L("Beachflag, roll-ups, program, sanghæfte og parkkort","Beach flags, roll-ups, programme, songbook and park map")]],
+ shots:[
+  {src:"img/stafet-1.webp",w:1800,h:980,alt:L("Lilla beachflag med Stafet for Livet og gult beachflag med Fighter i en park, ved siden af et skilt med oversigtskort over parken","A purple beach flag reading Stafet for Livet and a yellow one reading Fighter in a park, next to a sign with a map of the park"),cap:L("Beachflag og parkkort","Beach flags and park map")},
+  {src:"img/stafet-2.webp",w:1800,h:980,alt:L("Sanghæfte med illustrerede instrumenter og et lilla og gult program til Stafet for Livet","A songbook with illustrated instruments and a purple and a yellow programme for Stafet for Livet"),cap:L("Sanghæfte og program","Songbook and programme")},
+  {src:"img/stafet-3.webp",w:1800,h:980,alt:L("Tre roll-ups: Bliv frivillig, Stafet for Livet Brønderslev og Fighter","Three roll-ups: Become a volunteer, Stafet for Livet Brønderslev and Fighter"),cap:L("Roll-ups","Roll-ups")}],
+ hl:[L("Frivilligt arbejde, ","Volunteer work, "),L("leveret top professionelt.","delivered with top professionalism.")],
+ sections:[
+  {brand:true,h:L("Organisationen","The organisation"),pull:L("Et fællesskab, der kæmper, fejrer og husker.","A community that fights, celebrates and remembers."),chips:[L("Under Kræftens Bekæmpelse","Under the Danish Cancer Society"),L("Frivilligt drevet","Volunteer-run")],p:[
+   L("Stafet for Livet er et frivilligt drevet fællesskabsarrangement under Kræftens Bekæmpelse. Deltagerne går eller løber sammen på en rute i op til et døgn. De samler penge ind til kampen mod kræft, og dagen er også en anledning til at mindes dem, vi har mistet, og til at give håb til dem, der kæmper.","Stafet for Livet is a volunteer-run community event under the Danish Cancer Society. Participants walk or run together on a route for up to a day. They raise money for the fight against cancer, and the day is also an occasion to remember those we have lost and to give hope to those who are fighting."),
+   L("Vi var selv med til arrangementet, og det var fantastisk at se det hele komme sammen og støtte en god sag.","We attended the event ourselves, and it was amazing to see everything come together and support a great cause.")]},
+  {h:L("Opgaven","The brief"),tag:L("Tre målgrupper, der skal kunne kendes fra hinanden.","Three target audiences that have to be told apart."),p:[
+   L("Vi skulle lave en serie printmaterialer til Stafet for Livet Brønderslev 2024, som passede til brandets identitet. Kommunikationen skulle tale til tre forskellige målgrupper, så det var vigtigt, at man med det samme kunne se, hvem et materiale var rettet mod.","We were tasked with creating a series of print materials for Stafet for Livet Brønderslev 2024 that fit the brand's identity. The communication had to speak to three different target audiences, so it was important that you could see right away who a piece was aimed at."),
+   L("Det løste vi med brandets farvepalet. Gul bruger vi udelukkende til alt, der er rettet mod Fighter-målgruppen, altså dem, der har eller har haft kræft. Resten af kommunikationen holder sig til brandets lilla.","We solved that with the brand's colour palette. Yellow is used exclusively for everything aimed at the Fighter audience, those who have or have had cancer. The rest of the communication keeps to the brand's purple."),
+   L("Vi arbejdede tæt sammen med Tina Vedel fra Stafet for Livet, og samarbejdet var nemt og godt. Det var en ære at bidrage til et så meningsfuldt arrangement, og jeg håber at arbejde sammen med dem igen.","We worked closely with Tina Vedel from Stafet for Livet, and the collaboration was smooth and productive. It was an honour to contribute to such a meaningful event, and I hope to work with them again.")]},
+  {h:L("Printdesign","Print design"),tag:L("Fra parken til sangen.","From the park to the songbook."),p:[
+   L("Materialerne dækker hele arrangementet, fra det man ser, når man ankommer, til det man holder i hånden under dagen.","The materials cover the whole event, from what you see when you arrive to what you hold in your hand during the day.")]},
+  {sub:true,h:L("Beachflag og parkkort","Beach flags and park map"),tag:L("Lilla til arrangementet. Gul til Fighter.","Purple for the event. Yellow for Fighter."),p:[
+   L("Beachflagene byder gæsterne velkommen i parken, og her ser man farveopdelingen første gang: lilla til selve Stafet for Livet og gult til Fighter. Parkkortet giver overblik over ruterne, scenen, pavillonerne og alt det praktiske.","The beach flags welcome guests to the park, and this is where the colour split first shows: purple for Stafet for Livet itself and yellow for Fighter. The park map gives an overview of the routes, the stage, the pavilions and all the practical information.")],shot:0},
+  {sub:true,h:L("Sanghæfte og program","Songbook and programme"),tag:L("Ét program til alle. Ét til Fighters.","One programme for everyone. One for Fighters."),p:[
+   L("Sanghæftet har en legende illustration af instrumenter, og det er lavet til at blive genbrugt. Programmet findes i lilla til hele arrangementet og i gult til Fighter-programmet, så man hurtigt finder det, der gælder én selv.","The songbook has a playful illustration of instruments and is made to be reused. The programme comes in purple for the whole event and in yellow for the Fighter programme, so people quickly find what applies to them.")],shot:1},
+  {sub:true,h:L("Roll-ups","Roll-ups"),tag:L("Tre budskaber. Samme univers.","Three messages. One universe."),p:[
+   L("Tre roll-ups taler til hver sin målgruppe: Bliv frivillig, selve arrangementet og Fighter. De bruger billeder fra tidligere Stafetter og QR-koder til mere information og tilmelding, og den gule roll-up går igen i Fighter-farverne.","Three roll-ups each speak to their own audience: Become a volunteer, the event itself and Fighter. They use photos from earlier Stafets and QR codes for more information and sign-up, and the yellow roll-up carries the Fighter colours.")],shot:2},
+  {h:L("Udtalelse","Testimonial"),testi:true,p:[]}]},
+{id:"bloom-burst-confetti",t:"Bloom Burst Confetti",real:true,c:["identitet"],cl:L("Visuel identitet","Visual identity"),cover:"img/bloom-cover.webp",k:L("Konfetti","Confetti"),
+ hv:{h:L("Visuel identitet","Visual identity"),p:L("Konfetti lavet af kasserede blomster","Confetti made from discarded flowers"),b:L("Se casen","See the case")},
+ kort:L("Bloom Burst Confetti laver konfetti af kasserede blomster, så du kan holde en fest uden oprydning. Jeg har designet deres visuelle identitet med logo, farver, grafiske elementer og typografi.","Bloom Burst Confetti makes confetti from discarded flowers, so you can throw a party without the cleanup. I designed their visual identity with logo, colours, graphic elements and typography."),
+ meta:[[S.rRole,L("Grafisk designer","Graphic designer")],[S.rInd,L("Konfetti og bæredygtighed","Confetti and sustainability")],[S.rMkt,L("Danmark","Denmark")],[S.rDel,L("Logo, farver, grafiske elementer og typografi","Logo, colours, graphic elements and typography")]],
+ shots:[
+  {src:"img/bloom-p2.webp",w:1000,h:1250,alt:L("Bloom Burst Confetti-logoet på grøn baggrund med et rundt mærke, et mønstret kort og et klistermærke","The Bloom Burst Confetti logo on a green background with a round tag, a patterned card and a sticker"),cap:L("Logo og mærkater","Logo and labels")},
+  {src:"img/bloom-p1.webp",w:1000,h:1250,alt:L("Monogrammet med B og blomst i pink, brun, grøn og lilla","The B and flower monogram in pink, brown, green and purple"),cap:L("Monogram i fire farver","Monogram in four colours")},
+  {src:"img/bloom-p3.webp",w:1000,h:1250,alt:L("Blomster og hjerteformede kronblade i otte farver","Flowers and heart-shaped petals in eight colours"),cap:L("Grafiske elementer","Graphic elements")},
+  {src:"img/bloom-p4.webp",w:1000,h:1250,alt:L("Typografi med Playfair og Nunito og teksten Oprydningsfri konfetti til din fest","Typography with Playfair and Nunito and the text Cleanup-free confetti for your party"),cap:L("Typografi","Typography")}],
+ dshots:[
+  {src:"img/bloom-l2.webp",w:1800,h:980,alt:L("Bloom Burst Confetti-logoet på grøn baggrund med et rundt mærke, et mønstret kort og to klistermærker","The Bloom Burst Confetti logo on a green background with a round tag, a patterned card and two stickers"),cap:L("Logo og mærkater","Logo and labels")},
+  {src:"img/bloom-l1.webp",w:1800,h:980,alt:L("Monogrammet med B og blomst i pink, brun, grøn og lilla","The B and flower monogram in pink, brown, green and purple"),cap:L("Monogram i fire farver","Monogram in four colours")},
+  {src:"img/bloom-l3.webp",w:1800,h:980,alt:L("Blomster og hjerteformede kronblade i otte farver","Flowers and heart-shaped petals in eight colours"),cap:L("Grafiske elementer","Graphic elements")},
+  {src:"img/bloom-l4.webp",w:1800,h:980,alt:L("Typografi med Playfair og Nunito og teksten Oprydningsfri konfetti til din fest","Typography with Playfair and Nunito and the text Cleanup-free confetti for your party"),cap:L("Typografi","Typography")},
+  {wide:true,src:"img/bloom-guide.webp",w:2400,h:1543,alt:L("Ni sider fra Bloom Burst Confettis designguide i et gitter: logo, afstand, farvepalette, farvekombinationer, grafiske elementer og typografi","Nine pages from the Bloom Burst Confetti design guide in a grid: logo, spacing, colour palette, colour combinations, graphic elements and typography"),cap:L("Sider fra designguiden","Pages from the design guide")}],
+ credit:L("Udført i mit arbejde hos Marketisr.","Created during my time at Marketisr."),
+ hl:[L("Oprydningsfri konfetti, ","Cleanup-free confetti, "),L("med en identitet fuld af liv.","with an identity full of life.")],
+ sections:[
+  {brand:true,h:L("Brandet","The brand"),pull:L("Konfetti, der ikke efterlader rod.","Confetti that leaves no mess."),chips:[L("Kreativt","Creative"),L("Sjovt","Fun"),L("Bæredygtigt","Sustainable"),L("Natur","Nature")],p:[
+   L("Bloom Burst Confetti udvikler konfetti af kasserede blomster, så du kan holde en fest uden oprydning. Virksomheden brænder for cirkulær økonomi og for at skabe bæredygtige løsninger.","Bloom Burst Confetti develops confetti from discarded flowers, so you can enjoy a party without the hassle of cleanup. The company is passionate about circular economy and creating sustainable solutions.")]},
+  {h:L("Opgaven","The brief"),tag:L("En identitet, der kan det hele.","An identity that does it all."),p:[
+   L("Identiteten skulle afspejle virksomhedens værdier, fortælle tydeligt, hvad produktet er, og tale til målgruppen.","The identity had to reflect the company's values, communicate the product clearly and appeal to the target audience."),
+   L("Fire ord styrede arbejdet: kreativt, sjovt, bæredygtigt og natur. De er blevet til et legende blomsterunivers, varme jordfarver og en klassisk typografi, der giver produktet en følelse af kvalitet.","Four words guided the work: creative, fun, sustainable and nature. They became a playful flower language, warm earthy colours and a classic typography that gives the product a feeling of quality.")]},
+  {h:L("Visuel identitet","Visual identity"),tag:L("Fra blomst til konfetti.","From flower to confetti."),p:[
+   L("Identiteten er bygget op omkring blomsten, som går igen i alt fra logoet til mønstrene.","The identity is built around the flower, which returns in everything from the logo to the patterns.")]},
+  {sub:true,h:L("Logo","Logo"),tag:L("Et ordmærke med en blomst midt i.","A wordmark with a flower in the middle."),p:[
+   L("Ordmærket kombinerer en elegant serif med en blomst, der er blevet en del af selve navnet. Til mindre flader er der et monogram med et B og en lille blomst. Logoet fungerer på mærkater, kartonmærker og klistermærker.","The wordmark combines an elegant serif with a flower that has become part of the name itself. For smaller surfaces there is a monogram with a B and a small flower. The logo works on labels, cardboard tags and stickers.")],shot:0},
+  {sub:true,h:L("Farver","Colours"),tag:L("Fire farver fra naturen.","Four colours from nature."),p:[
+   L("Paletten består af pink, grøn, lilla og brun, altid sammen med et varmt råhvidt. Hver farve kan bære monogrammet, så brandet kan skifte udtryk og stadig føles som ét.","The palette consists of pink, green, purple and brown, always together with a warm off-white. Each colour can carry the monogram, so the brand can change its look and still feel like one.")],shot:1},
+  {sub:true,h:L("Grafiske elementer","Graphic elements"),tag:L("Blomster og kronblade, der kan sættes sammen.","Flowers and petals that can be combined."),p:[
+   L("Blomsten og et lille hjerteformet kronblad findes i lyse og mørke versioner af alle farverne. De kan sættes sammen til mønstre, som det man ser på kartonmærket.","The flower and a small heart-shaped petal come in light and dark versions of all the colours. They can be combined into patterns, like the one on the cardboard tag.")],shot:2},
+  {sub:true,h:L("Typografi","Typography"),tag:L("Klassisk og rund.","Classic and round."),p:[
+   L("Playfair giver overskrifterne ro og kvalitet, og Nunito gør brødteksten rund og venlig. Sammen rammer de balancen mellem noget håndplukket og noget legende.","Playfair gives the headlines calm and quality, and Nunito makes the body text round and friendly. Together they strike the balance between something handpicked and something playful.")],shot:3},
+  {h:L("Designguide","Design guide"),tag:L("Hele identiteten samlet ét sted.","The whole identity in one place."),p:[
+   L("Logo, afstandsregler, farvepalette, farvekombinationer, grafiske elementer og typografi er samlet i en designguide, så identiteten kan bruges ens på tværs af materialer.","Logo, spacing rules, colour palette, colour combinations, graphic elements and typography are gathered in a design guide, so the identity can be used consistently across materials.")],shot:4}]},
+{id:"cc-flowery",t:"CC Flowery",real:true,stack:true,mix:true,c:["identitet"],cl:L("Visuel identitet","Visual identity"),cover:"img/cc-cover.webp",k:L("Smykker","Jewellery"),
+ hv:{h:L("Visuel identitet","Visual identity"),p:L("Smykker lavet af ægte blomster","Jewellery made from real flowers"),b:L("Se casen","See the case")},
+ kort:L("CC Flowery er to søstre, der håndlaver smykker af ægte blomster. Jeg har designet deres visuelle identitet med logo, farver, typografi, Instagram-feed, takkekort og emballage.","CC Flowery is two sisters who handmake jewellery from real flowers. I designed their visual identity with logo, colours, typography, Instagram feed, thank-you cards and packaging."),
+ meta:[[S.rRole,L("Grafisk designer","Graphic designer")],[S.rInd,L("Håndlavede smykker","Handmade jewellery")],[S.rMkt,L("Danmark","Denmark")],[S.rDel,L("Logo, farver, typografi, SoMe, takkekort og emballage","Logo, colours, typography, social media, thank-you cards and packaging")]],
+ shots:[
+  {src:"img/cc-2.webp",w:1194,h:621,alt:L("CC Flowery-logoet på råhvid baggrund med fem farvepiller i blå, terracotta, lilla, sennep og grøn","The CC Flowery logo on an off-white background with five colour pills in blue, terracotta, purple, mustard and green"),cap:L("Logo og farver","Logo and colours")},
+  {half:true,src:"img/cc-1.webp",w:1080,h:1080,alt:L("CC Flowery-logoet og blomstermærket, der går fra skitse til færdigt logo, ved siden af farvede piller","The CC Flowery logo and flower mark going from sketch to finished logo, next to coloured pills"),cap:L("Fra skitse til logo","From sketch to logo")},
+  {half:true,src:"img/cc-10.webp",w:676,h:676,alt:L("To smykkeæsker med CC Flowery-logo i grønt græs. Foto: MLP FOTO","Two jewellery boxes with the CC Flowery logo in green foliage. Photo: MLP FOTO"),cap:L("Smykkeæsker","Jewellery boxes")},
+  {src:"img/cc-4.webp",w:1800,h:861,alt:L("Typografi med Quiche Flare, Playfair og Rounded Mplus 1c på grøn baggrund","Typography with Quiche Flare, Playfair and Rounded Mplus 1c on a green background"),cap:L("Typografi","Typography")},
+  {src:"img/cc-6.webp",w:1800,h:861,alt:L("Instagram-profilen for CC Flowery og to forslag til feedets opsætning","The CC Flowery Instagram profile and two proposals for the feed layout"),cap:L("Instagram-feed","Instagram feed")},
+  {src:"img/cc-7.webp",w:1800,h:861,alt:L("Takkekort med teksten Tillykke med dit nye smykke og gode råd til pleje","Thank-you cards with the text Congratulations on your new jewellery and care tips"),cap:L("Takkekort","Thank-you cards")}],
+ dshots:[
+  {src:"img/cc-1.webp",w:1080,h:1080,alt:L("CC Flowery-logoet og blomstermærket, der går fra skitse til færdigt logo, ved siden af farvede piller","The CC Flowery logo and flower mark going from sketch to finished logo, next to coloured pills"),cap:L("Fra skitse til logo","From sketch to logo")},
+  {src:"img/cc-2.webp",w:1194,h:621,alt:L("CC Flowery-logoet på råhvid baggrund med fem farvepiller i blå, terracotta, lilla, sennep og grøn","The CC Flowery logo on an off-white background with five colour pills in blue, terracotta, purple, mustard and green"),cap:L("Logo og farver","Logo and colours")},
+  {src:"img/cc-4.webp",w:1800,h:861,alt:L("Typografi med Quiche Flare, Playfair og Rounded Mplus 1c på grøn baggrund","Typography with Quiche Flare, Playfair and Rounded Mplus 1c on a green background"),cap:L("Typografi","Typography")},
+  {src:"img/cc-6.webp",w:1800,h:861,alt:L("Instagram-profilen for CC Flowery og to forslag til feedets opsætning","The CC Flowery Instagram profile and two proposals for the feed layout"),cap:L("Instagram-feed","Instagram feed")},
+  {src:"img/cc-7.webp",w:1800,h:861,alt:L("Takkekort med teksten Tillykke med dit nye smykke og gode råd til pleje","Thank-you cards with the text Congratulations on your new jewellery and care tips"),cap:L("Takkekort","Thank-you cards")},
+  {src:"img/cc-9.webp",w:1211,h:907,alt:L("To smykkeæsker med CC Flowery-logo på en sten. Foto: MLP FOTO","Two jewellery boxes with the CC Flowery logo on a stone. Photo: MLP FOTO"),cap:L("Smykkeæsker","Jewellery boxes")},
+  {wide:true,src:"img/cc-guide.webp",w:2400,h:1543,alt:L("Otte sider fra CC Flowerys designguide i et gitter: logo, variationer, farvepalette, typografi, SoMe, smykkeæske, visitkort og takkekort","Eight pages from the CC Flowery design guide in a grid: logo, variations, colour palette, typography, social media, jewellery box, business cards and thank-you cards"),cap:L("Sider fra designguiden","Pages from the design guide")}],
+ credit:L("Udført som freelanceopgave.","Created as a freelance project."),
+ hl:[L("Smykker af ægte blomster, ","Jewellery of real flowers, "),L("med en identitet, der blomstrer.","with an identity in bloom.")],
+ sections:[
+  {brand:true,h:L("Brandet","The brand"),pull:L("Smykker, der er lavet af rigtige blomster.","Jewellery made from real flowers."),chips:[L("Håndlavet","Handmade"),L("Ægte blomster","Real flowers"),L("Kreativt","Creative"),L("Natur","Nature")],p:[
+   L("CC Flowery består af to søstre, Caroline og Carina, der håndlaver smykker. Deres største koncept og unikke styrke er, at smykkerne er lavet af ægte blomster. Kreativiteten flyder hos CC Flowery.","CC Flowery consists of two sisters, Caroline and Carina, who make handmade jewellery. Their biggest concept and their USP is that the jewellery is made from real flowers. The creativity at CC Flowery is just flowing.")]},
+  {h:L("Opgaven","The brief"),tag:L("En identitet, der er lige så særlig som smykkerne.","An identity as special as the jewellery."),p:[
+   L("Den visuelle identitet skulle afspejle det unikke koncept, personligheden, kvaliteten, kreativiteten og naturen.","The visual identity had to reflect the unique concept, the personality, the quality, the creativity and the nature."),
+   L("Resultatet er en identitet bygget op omkring en blomst i brandets farver, en dyb skovgrøn og en klassisk serif, der sammen giver et håndlavet og kvalitetsbevidst udtryk.","The result is an identity built around a flower in the brand's colours, a deep forest green and a classic serif that together give a handmade, quality-minded look.")]},
+  {h:L("Visuel identitet","Visual identity"),tag:L("Fra blomst til hele brandet.","From a flower to the whole brand."),p:[
+   L("Identiteten tager udgangspunkt i blomsten, som går igen i logoet, i Instagram-feedet og i farverne på tværs af alle materialer.","The identity starts with the flower, which returns in the logo, in the Instagram feed and in the colours across all materials.")]},
+  {sub:true,h:L("Logo","Logo"),tag:L("En blomst med fire kronblade.","A flower with four petals."),p:[
+   L("Logoet er en blomst med fire kronblade i brandets farver og et par små stjerner, der giver et glimt af noget funklende. Det kan stå sammen med et stjerne- og stilkmærke over ordmærket, eller som en kompakt version med blomsten ved siden af navnet. Under navnet står Jewelry Co.","The logo is a flower with four petals in the brand's colours and a few small stars that add a hint of sparkle. It can stand with a stem and leaf above the wordmark, or as a compact version with the flower next to the name. Below the name it says Jewelry Co.")],shot:0},
+  {sub:true,h:L("Farver","Colours"),tag:L("Fem farver og en varm bund.","Five colours and a warm base."),p:[
+   L("Paletten består af blå, terracotta, lilla og sennep, en dyb skovgrøn og en varm, lys creme. Farverne kommer fra kronbladene i logoet og går igen i alt fra feed til kort.","The palette consists of blue, terracotta, purple and mustard, a deep forest green and a warm, light cream. The colours come from the petals in the logo and return in everything from the feed to the cards."),
+   L("Kronbladenes fire farver er valgt som en square-farveharmoni. Farverne ligger med lige stor afstand rundt på farvehjulet og står dermed i hver sin ende af det. Netop den kontrast udstråler kreativitet og sjov, som er en vigtig del af brandets personlighed.","The four petal colours are chosen as a square colour harmony. The colours sit at equal distances around the colour wheel and so stand at opposite ends of it. It is exactly that contrast that radiates creativity and fun, which is an important part of the brand's personality."),
+   L("Den dybe skovgrønne symboliserer naturen, som hele brandet handler om. Den lyse creme er paletens neutrale farve: den balancerer helheden og dæmper udtrykket, så det ikke bliver for overvældende.","The deep forest green symbolises nature, which is what the whole brand is about. The light cream is the neutral colour of the palette: it balances the whole and tones the look down, so it does not become overwhelming."),
+   L("Af samme grund er det grøn, der bruges mest, mens de fire farver fra square-harmonien bruges sparsomt som accenter.","For the same reason, green is the colour used most, while the four square-harmony colours are used sparingly as accents.")],shot:1},
+  {sub:true,h:L("Typografi","Typography"),tag:L("Klassisk med karakter.","Classic with character."),p:[
+   L("Quiche Flare og Playfair er elegante serif-skrifter med karakter og giver identiteten kvalitet. Rounded Mplus 1c er rund og venlig og bruges, hvor teksten skal være let at læse.","Quiche Flare and Playfair are elegant serif typefaces with character that give the identity quality. Rounded Mplus 1c is round and friendly and is used where the text needs to be easy to read.")],shot:2},
+  {sub:true,h:L("Instagram-feed","Instagram feed"),tag:L("To måder at sætte feedet op på.","Two ways to set up the feed."),p:[
+   L("Jeg har lavet to forslag til opsætningen af feedet på Instagram. Det ene er sat op i et mønster efter blomsten i logoet, og det andet er mere pragmatisk. Begge veksler mellem fotos af smykkerne og flader i brandets farver.","I made two proposals for the Instagram feed. One is set up in a pattern after the flower in the logo, and the other is more pragmatic. Both alternate between photos of the jewellery and panels in the brand's colours.")],shot:3},
+  {sub:true,h:L("Takkekort","Thank-you cards"),tag:L("En personlig hilsen fra søstrene.","A personal greeting from the sisters."),p:[
+   L("Kortet følger med smykket og siger Tillykke med dit nye smykke. På bagsiden er der gode råd til pleje af smykket og en hilsen fra Caroline og Carina, så købet føles personligt.","The card comes with the jewellery and says Congratulations on your new jewellery. On the back there are care tips and a greeting from Caroline and Carina, so the purchase feels personal.")],shot:4},
+  {sub:true,h:L("Emballage","Packaging"),tag:L("Logoet på æsken.","The logo on the box."),p:[
+   L("Smykkerne pakkes i æsker med logoet trykt i folie. De er fotograferet ude i naturen, hvor de passer til smykkernes blomster.","The jewellery is packed in boxes with the logo printed in foil. They are photographed outdoors in nature, which suits the flowers in the jewellery.")],shot:5},
+  {h:L("Designguide","Design guide"),tag:L("Hele identiteten samlet ét sted.","The whole identity in one place."),p:[
+   L("Logo og variationer, farver, typografi og eksempler på brug som Instagram, smykkeæske, visitkort og takkekort er samlet i en designguide.","Logo and variations, colours, typography and examples of use such as Instagram, jewellery box, business cards and thank-you cards are gathered in a design guide.")],shot:6}]}];
+const soonCard=(c,i,fl="alle")=>`<div class="card soon-card" role="group" aria-label="${c.t}: ${T(S.soon)}" data-c="${c.c.join(" ")}"${fl!=="alle"&&!c.c.includes(fl)?" hidden":""} style="--i:${i}"><div class="sc-top"><span>${T(c.k)} · ${T(c.co)}</span><span class="spill"><i></i>${T(S.soon)}</span></div><div><h3>${tEm(c)}</h3><p class="sc-d">${T(c.d)}</p></div><div class="sc-w"><b>${T(S.myWork)}</b>${T(c.w)}${c.x?`<br><em>${T(c.x)}</em>`:""}</div></div>`;
+
+/* ---- teaser hero: phone mockups (placeholder creatives, fictional brand) ---- */
+const PT={brand:L("dit.brand","your.brand"),spons:L("Sponsoreret","Sponsored"),
+saleK:L("Sommerudsalg","Summer sale"),today:L("Kun i dag","Today only"),shop:L("Shop nu","Shop now"),saleC:L("Sommeren er her. Spar 30 % på hele sortimentet.","Summer is here. Save 30% across the range."),
+colH:L("Nye farver er landet.","New colours have landed."),colB:L("Se kollektionen","See the collection"),colC:L("Nye farver, nye favoritter.","New colours, new favourites."),
+cartK:L("Din kurv","Your cart"),cartH:L("Din kurv savner dig.","Your cart misses you."),cartB:L("Gå til kurven","Go to cart"),cartP:L("Du har lagt to varer i kurven. De ligger klar, men vi kan ikke love, at de bliver der for evigt.","You've added two items to your cart. They're ready, but we can't promise they'll stay forever."),cartCo:L("Fortsæt til kassen","Continue to checkout"),cartF:L("Du modtager denne e-mail, fordi du har lagt varer i din kurv. Afmeld","You're receiving this email because you added items to your cart. Unsubscribe"),ship:L("Frit fragt over 499 kr.","Free shipping over 499 DKK"),
+favH:L("Ugens favoritter.","This week's favourites."),favP:L("Fire ting, vi ikke kan lade være med at snakke om.","Four things we can't stop talking about."),favB:L("Se alle favoritter","See all favourites"),
+sonerCap:L("Nostalgia Limited Edition. Kun 100 stk. pr. urskive.","Nostalgia Limited Edition. Only 100 pieces per dial."),realCap:L("Boxers i lyocell. Ultrablød og åndbar.","Boxers in lyocell. Ultra-soft and breathable."),bio:L("Brandet, der vil ses.<br>Fra første blik.","The brand that wants to be seen.<br>From first glance."),follow:L("Følg","Follow"),msg:L("Besked","Message"),idK:L("Visuel identitet","Visual identity")};
+const ICO=p=>`<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#15130f" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="${p}"/></svg>`;
+const ACTS=`<div class="act">${ICO("M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z")}${ICO("M4 5h16v11H9l-5 4z")}${ICO("M21 3 3 10l7 3 3 7z")}</div>`;
+const abs=(st)=>`<div style="position:absolute;${st}"></div>`;
+const feed=(cr,cta,cap,brand=T(PT.brand),av="")=>`<div class="scr"><div class="nt"></div><div class="fh"><div class="fav">${av}</div><div><b>${brand}</b><small>${T(PT.spons)}</small></div></div><div class="cr">${cr}</div><div class="ctab"><span>${cta}</span><span style="font-size:15px;line-height:1">›</span></div>${ACTS}<div class="cap"><b>${brand}</b> ${cap}</div></div>`;
+const tile=(bg,sh)=>`<div style="flex:1;aspect-ratio:1;border-radius:10px;background:${bg};position:relative;overflow:hidden">${sh}</div>`;
+const GR="linear-gradient(135deg,#ff4d4d,#ff7a3c 55%,#ffb347)";
+const adSale=()=>feed(`<div style="position:absolute;inset:0;background:#fff1df"></div>${abs("right:-34px;bottom:-34px;width:170px;height:170px;border-radius:50%;background:"+GR)}<div style="position:absolute;left:16px;top:16px;font-size:9px;font-weight:600;letter-spacing:.14em;text-transform:uppercase">${T(PT.saleK)}</div><div style="position:absolute;left:14px;top:34px;font-size:78px;font-style:italic;letter-spacing:-0.06em;line-height:1">−30%</div><div style="position:absolute;left:16px;bottom:18px"><span class="pl" style="background:#15130f;color:#fff">${T(PT.today)}</span></div>`,T(PT.shop),T(PT.saleC));
+const adColor=()=>feed(`<div style="position:absolute;inset:0;background:#1f3a2f"></div>${abs("left:34px;bottom:46px;width:96px;height:96px;border-radius:50%;background:#ff7a3c")}${abs("left:84px;bottom:30px;width:96px;height:96px;border-radius:50%;background:#fbdccd;mix-blend-mode:screen;opacity:.9")}${abs("left:140px;bottom:64px;width:76px;height:76px;border-radius:50%;background:#8fb39e")}<div style="position:absolute;left:16px;top:20px;width:170px;color:#f6efe2;font-size:30px;font-style:italic;letter-spacing:-0.04em;line-height:1">${T(PT.colH)}</div><div style="position:absolute;right:14px;bottom:14px"><span class="pl" style="background:#f6efe2;color:#1f3a2f">${T(PT.colB)}</span></div>`,T(PT.colB),T(PT.colC));
+const mailHead=`<div style="padding:38px 12px 10px;text-align:center;font-weight:700;font-size:13px;letter-spacing:-0.02em">${T(PT.brand)}</div>`;
+const mailCart=()=>`<div class="scr"><div class="nt"></div><div class="emsc">${mailHead}<div style="margin:0 10px;border-radius:14px;padding:18px 14px 16px;background:${GR}"><div style="font-size:9px;font-weight:600;letter-spacing:.14em;text-transform:uppercase">${T(PT.cartK)}</div><div style="margin-top:6px;font-size:28px;font-style:italic;letter-spacing:-0.05em;line-height:1">${T(PT.cartH)}</div><div style="margin-top:12px"><span class="pl" style="background:#15130f;color:#fff">${T(PT.cartB)}</span></div></div><div style="display:flex;gap:8px;margin:12px 10px 0">${tile("#fbdccd",abs("left:22%;top:22%;width:56%;height:56%;border-radius:50%;background:#ff7a3c"))}${tile("#dfe8dc",abs("left:18%;top:30%;width:64%;height:40%;border-radius:99px;background:#1f3a2f"))}</div><div style="margin:10px 12px 0;font-size:10.5px;line-height:1.45;color:#3a3630">${T(PT.cartP)}</div><div style="margin:12px 10px 0;border-radius:99px;background:#15130f;color:#fff;text-align:center;padding:10px;font-weight:600;font-size:11px">${T(PT.cartCo)}</div><div style="margin:16px 12px 0;padding-top:10px;border-top:1px solid #e4e0d6;font-size:8.5px;color:#6b675e;line-height:1.5">${T(PT.cartF)}</div><div style="margin:14px 10px 0;border-radius:14px;padding:14px;background:#fff1df"><div style="font-size:18px;font-style:italic;letter-spacing:-0.04em;line-height:1">${T(PT.ship)}</div></div><div style="height:160px"></div></div></div>`;
+const mailFav=()=>`<div class="scr"><div class="nt"></div><div class="emsc" style="animation-delay:-3s">${mailHead}<div style="margin:0 12px;font-size:30px;font-style:italic;letter-spacing:-0.05em;line-height:1">${T(PT.favH)}</div><div style="margin:8px 12px 0;font-size:10.5px;color:#3a3630;line-height:1.45">${T(PT.favP)}</div><div style="display:flex;gap:8px;margin:14px 10px 0">${tile("#fbe9c6",abs("left:25%;top:25%;width:50%;height:50%;border-radius:50%;background:#ff7a3c"))}${tile("#e8e3d8",abs("left:20%;top:20%;width:60%;height:60%;border-radius:14px;background:#15130f;transform:rotate(14deg)"))}</div><div style="display:flex;gap:8px;margin:8px 10px 0">${tile("#dfe8dc",abs("left:28%;top:18%;width:44%;height:64%;border-radius:99px;background:#1f3a2f"))}${tile("#fbdccd",abs("left:18%;top:36%;width:64%;height:28%;border-radius:99px;background:#ff4d4d"))}</div><div style="margin:14px 10px 0;border-radius:99px;background:${GR};text-align:center;padding:10px;font-weight:600;font-size:11px">${T(PT.favB)}</div><div style="height:200px"></div></div></div>`;
+const GRIDT=[["#fbdccd",abs("left:25%;top:25%;width:50%;height:50%;border-radius:50%;background:#ff7a3c")],["#15130f",`<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fbe9c6;font-size:22px;font-style:italic;letter-spacing:-0.05em">Aa</div>`],["#fbe9c6",abs("left:20%;top:20%;width:60%;height:60%;border-radius:14px;background:#ff4d4d;transform:rotate(12deg)")],["#1f3a2f",abs("left:30%;top:20%;width:40%;height:60%;border-radius:99px;background:#fbdccd")],["#ff7a3c",`<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#15130f;font-size:12px;font-weight:700;text-align:center;line-height:1.1">dit.<br>brand</div>`],["#e8e3d8",abs("left:25%;top:25%;width:50%;height:50%;border-radius:50%;border:5px solid #15130f")],["#fbe9c6",abs("left:18%;top:40%;width:64%;height:20%;border-radius:99px;background:#1f3a2f")],["#fbdccd",abs("left:22%;top:22%;width:56%;height:56%;border-radius:50%;background:"+GR)],["#15130f",`<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#ffb347;font-size:20px;font-style:italic;letter-spacing:-0.05em">hej</div>`]];
+const idProfile=()=>`<div class="scr"><div class="nt"></div><div style="padding:36px 12px 8px;display:flex;align-items:center;gap:10px"><div style="flex:none;width:52px;height:52px;border-radius:50%;padding:2px;background:linear-gradient(120deg,#ff4d4d,#ffb347)"><div style="width:100%;height:100%;border-radius:50%;background:#fbe9c6;border:2px solid #fff;box-sizing:border-box;display:flex;align-items:center;justify-content:center;font-size:20px;font-style:italic;font-weight:600;letter-spacing:-0.05em">d</div></div><div><b style="font-size:12px">${T(PT.brand)}</b><div style="font-size:9.5px;color:#6b675e;line-height:1.35;margin-top:2px">${T(PT.bio)}</div></div></div><div style="display:flex;gap:6px;padding:4px 12px 10px"><span class="pl" style="background:#15130f;color:#fff;flex:1;text-align:center">${T(PT.follow)}</span><span class="pl" style="background:#f1efe9;flex:1;text-align:center">${T(PT.msg)}</span></div><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:2px">${GRIDT.map(g=>`<div style="aspect-ratio:1;background:${g[0]};position:relative;overflow:hidden">${g[1]}</div>`).join("")}</div></div>`;
+const idSplash=()=>`<div class="scr" style="background:#fbe9c6"><div class="nt"></div><div style="position:absolute;left:0;right:0;top:70px;text-align:center"><div style="margin:0 auto;width:92px;height:92px;border-radius:50%;background:${GR};position:relative"><div style="position:absolute;left:22px;top:22px;width:48px;height:48px;border-radius:50%;border:7px solid #fbe9c6;border-right-color:transparent;transform:rotate(-30deg)"></div></div><div style="margin-top:16px;font-size:30px;font-style:italic;letter-spacing:-0.05em;line-height:1">${T(PT.brand)}</div><div style="margin-top:6px;font-size:9px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#5d5850">${T(PT.idK)}</div></div><div style="position:absolute;left:18px;right:18px;bottom:78px;display:flex;justify-content:center;gap:8px">${["#ff4d4d","#ff7a3c","#ffb347","#1f3a2f","#15130f"].map(c=>`<span style="width:28px;height:28px;border-radius:50%;background:${c}"></span>`).join("")}</div><div style="position:absolute;left:18px;right:18px;bottom:30px;display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid rgba(21,19,15,.25);padding-top:10px"><span style="font-size:26px;font-style:italic;letter-spacing:-0.05em;line-height:1">Aa</span><span style="font-size:9px;color:#5d5850">Instrument Sans</span></div></div>`;
+const realAd=(srcs,d,brand="Kim Denzler",cap=T(PT.realCap),av=`<img src="img/kim-profile.webp" alt="" width="24" height="24">`)=>feed(`<div class="adx">${srcs.map((x,i)=>`<img src="${x}" alt="" width="810" height="1013" style="animation-delay:${d+i*4}s">`).join("")}</div>`,T(PT.shop),cap,brand,av);
+const sonerAd=(d)=>realAd(["img/soner-launch-02.webp","img/soner-launch-04.webp","img/soner-launch-03.webp"],d,"SÖNER",T(PT.sonerCap),`<img src="img/soner-profile.webp" alt="" width="24" height="24">`);
+const realMail=(x,y,d)=>`<div class="scr"><div class="nt"></div><div class="emx" style="--d:${d}px">${[x,y].map(m=>`<img src="img/mail-${m[0]}.webp" alt="${T(m[1])}" width="468" height="2000">`).join("")}</div></div>`;
+const igProf=(name,bio,av,grid,alt)=>`<div class="scr"><div class="nt"></div><div style="padding:34px 12px 6px;display:flex;align-items:center;gap:10px"><div style="flex:none;width:52px;height:52px;border-radius:50%;padding:2px;background:linear-gradient(120deg,#ff4d4d,#ffb347)"><img src="img/${av}.webp" alt="" width="104" height="104" style="display:block;width:100%;height:100%;border-radius:50%;border:2px solid #fff;box-sizing:border-box;object-fit:cover"></div><div><b style="font-size:12px">${name}</b><div style="font-size:9.5px;color:#6b675e;line-height:1.35;margin-top:2px">${T(bio)}</div></div></div><div style="display:flex;gap:6px;padding:4px 12px 10px"><span class="pl" style="background:#15130f;color:#fff;flex:1;text-align:center">${T(PT.follow)}</span><span class="pl" style="background:#f1efe9;flex:1;text-align:center">${T(PT.msg)}</span></div><img src="img/${grid}.webp" alt="${T(alt)}" width="1086" height="1812" style="display:block;width:100%;height:auto"></div>`;
+const realId=(x,y,d)=>`<div class="scr"><div class="nt"></div><div class="emx" style="--d:${d}px">${[x,y].map(m=>`<img src="img/${m[0]}.webp" alt="${T(m[1])}" width="468" height="${m[2]}">`).join("")}</div></div>`;
+const flatlay=()=>{const P=[["cc-04",480,680,"Main Logo"],["cc-05",480,680,"Logo Variationer"],["cc-10",480,680,"Farvepalette"],["cc-12",480,680,"Typografi"],["bb-03",600,423,"Logo"],["bb-04",600,423,"Logo"],["bb-05",600,423,"Logo"],["bb-07",600,423,"Farvepalette"],["bb-10",600,423,"Grafiske elementer"],["bb-11",600,423,"Typografi"]];const nm=i=>i<4?"CC Flowery":"Bloom Burst Confetti";return `<div class="fl">${P.map((c,i)=>`<figure class="fc ${i<4?"p":"l"}" style="--fd:${(i*.1).toFixed(1)}s"><img src="img/gp-${c[0]}.webp" alt="${nm(i)}: ${c[3]}" width="${c[1]}" height="${c[2]}" loading="lazy"></figure>`).join("")}</div>`};
+const phones=(a,b)=>`<div class="pn b">${b}</div><div class="pn a">${a}</div>`;
+const arrowR=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>`;
+const reel=()=>`<section class="reel" aria-label="${T(S.title)}"><div class="stage" aria-hidden="true">
+<div class="sc s2 bg-in"><div class="ring"></div><div class="ring2"></div><div class="txt2"><div class="k">${T(S.s2k)}</div><p class="disp big xl">${lang==="da"?"2.000":"2,000"}<em>+</em></p><p class="sub">${T(S.s2t)}</p></div>${phones(realAd(["img/usp-01.webp","img/offer-02.webp","img/lifestyle-08.webp"],0),sonerAd(-2))}</div>
+<div class="sc s3 bg-or"><div class="ring"></div><div class="ring2"></div><div class="txt2" style="color:#15130f"><div class="k">${T(S.s3k)}</div><p class="disp big">${T(S.s3h1)}<em>${T(S.s3h2)}</em></p><p class="sub">${T(S.s3t)}</p></div>${phones(realMail(["soner",L("E-mailkampagne for SÖNER","Email campaign for SÖNER")],["kim",L("E-mailkampagne for Kim Denzler","Email campaign for Kim Denzler")],170),realMail(["mace",L("E-mailkampagne for Mace by Amalie","Email campaign for Mace by Amalie")],["charme",L("E-mailkampagne for Charmé Lingerie","Email campaign for Charmé Lingerie")],300))}</div>
+<div class="sc s4 bg-gr"><div class="ring"></div><div class="ring2"></div><div class="txt2"><div class="k">${T(S.s4k)}</div><p class="disp big">${T(S.s4h1)}<em>${T(S.s4h2)}</em></p><p class="sub">${T(S.s4t)}</p></div>${flatlay()}</div>
+<div class="stk lt st1"><i></i>${T(S.stk1)}</div><div class="stk dk st2"><i></i>${T(S.stk2)}</div><div class="stk lt st3"><i></i>${T(S.stk3)}</div><div class="stk dk st4"><i></i>${T(S.stk4)}</div>
+
+<div class="rbs"><div class="rb"><i></i></div><div class="rb"><i></i></div><div class="rb"><i></i></div></div></div>
+<div class="glass"><div class="gtop"><div class="avr"><img src="img/shannon-avatar.webp" width="320" height="320" alt="${T(S.photoAlt)}"></div><div class="hnote" aria-hidden="true"><div class="hand hi">${T(S.hHi)}</div><svg viewBox="0 0 90 50"><path d="M70 2C64 28 36 38 6 32"/><path d="M6 32l9 9.5M6 32l12-5.2"/></svg></div></div>
+<div class="gpill mono"><i></i>${T(S.pillShort)}</div>
+<h1 class="disp"><em>${T(S.h1i)}</em> ${T(S.h1m).trim()} <span class="circ">${T(S.h1c)}<svg viewBox="0 0 200 64" preserveAspectRatio="none" aria-hidden="true"><path d="M22 34C16 12 70 4 112 6C170 8 198 26 176 46C152 62 70 62 32 52C8 44 6 26 40 14"/></svg></span>${T(S.h1e)}</h1>
+<p>${T(S.heroP)}</p><div class="gts">${F.slice(1).map(f=>`<a class="gt" href="#filter-${f[0]}">${T(f[1])}</a>`).join("")}</div>
+<div class="gbot"><button type="button" class="seebtn" data-scroll>${T(S.seeCases)}<span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></button><div class="hand" aria-hidden="true">${T(S.hLine2)}</div></div></div></section>`;
+const strip=()=>`<div class="strip"><div><div class="disp">${T(S.st1n)}</div><div class="mono">${T(S.st1l)}</div></div><div><div class="disp">${T(S.st2n)}</div><div class="mono">${T(S.st2l)}</div></div><div><div class="disp">${T(S.st3n)}</div><div class="mono">${T(S.st3l)}</div></div></div>`;
+
+const home=(fl="alle")=>`<div class="wrap home">${reel()}${strip()}
+<div class="cshead"><div class="brk"><b class="a"></b><b class="b"></b><b class="c"></b><b class="d"></b><h2 class="disp">${T(S.casesH1)} <em class="mark">${T(S.casesH2)}</em></h2></div><div class="chips">${F.map((f,i)=>`<button type="button" class="chip${f[0]===fl?" on":""}" data-f="${f[0]}">${T(f[1])}</button>`).join("")}</div></div>
+<div class="grid${fl!=="alle"?" f":""}">${C.map((c,i)=>card(c,i,fl)).join("")}${SOON.map((c,i)=>soonCard(c,i+C.length,fl)).join("")}</div>
+${contactBox()}</div>`;
+
+const kpis=c=>`<div class="kpis">${c.kpis.map(k=>`<div><span class="num">${T(k[0])}</span><span>${T(k[1])}</span></div>`).join("")}</div><p class="note">${T(c.note)}</p>`;
+
+const quick=c=>`<div class="wrap"><a class="back" href="#home">${T(S.back)}</a>
+<div class="qh"><div><span class="tag">${T(c.cl)}</span><h1>${c.t}</h1><p class="lead">${T(c.kort)}</p>${c.credit?`<p class="credit">${T(c.credit)}</p>`:""}</div>
+<dl class="meta">${c.meta.map(m=>`<div><dt>${T(m[0])}</dt><dd>${T(m[1])}</dd></div>`).join("")}</dl></div>
+${c.kpis?kpis(c):""}
+${c.shots?(c.shots.length?mails(c):""):`<div class="gal">${["s6","s3","s3","s2","s2","s2"].map((s,i)=>ph(c.h,i,s)).join("")}</div>`}
+${c.sections&&c.sections.some(s=>s.wall)?teaser(c):""}
+<div class="cta"><div><h3>${T(S.ctaH)}</h3><p>${T(S.ctaP)}</p></div><a class="btn" href="#dybde-${c.id}">${T(S.ctaB)} <span>→</span></a></div></div>`;
+
+C.splice(1,0,D.splice(D.findIndex(x=>x.id==="soner"),1)[0]);
+C.splice(2,0,D.splice(D.findIndex(x=>x.id==="stafet-bronderslev"),1)[0]);
+C.splice(3,0,D.splice(D.findIndex(x=>x.id==="bloom-burst-confetti"),1)[0]);
+C.splice(4,0,D.splice(D.findIndex(x=>x.id==="cc-flowery"),1)[0]);
+const nextOf=c=>c.draft?c:C[(C.indexOf(c)+1)%C.length];
+const nextBox=c=>{const n=nextOf(c);if(!n||n===c)return `<a class="next" href="#home"><small>${T(S.moreSoon)}</small><h3>${T(S.allCases)} →</h3></a>`;return `<a class="next" href="#case-${n.id}"><small>${T(S.nextCase)}</small><h3>${n.t} →</h3></a>`};
+
+const pal=()=>{const seg=(bg,fg,n)=>`<i style="flex:${n};background:${bg};color:${fg}">${n}${lang==="da"?" %":"%"}</i>`;const W="#ffffff",B="#151515",Y="#ffeeaa";
+return `<div class="pal" role="img" aria-label="60-30-10"><div class="row"><span class="lab">Evergreen</span><div class="bar2">${seg(W,B,60)}${seg(B,W,30)}${seg(Y,B,10)}</div></div><div class="row"><span class="lab">${lang==="da"?"Salg":"Sale"}</span><div class="bar2">${seg(B,W,60)}${seg(W,B,30)}${seg(Y,B,10)}</div></div><p>${lang==="da"?"Farvefordeling i evergreen- og salgsmails (60-30-10)":"Colour split in evergreen and sale emails (60-30-10)"}</p></div>`};
+
+const WALL=[{k:"Offer",h:20,d:44,items:[{src:"img/offer-01.webp",w:810,h:1013,alt:L("Ét for hver dag – 7-pack med ugens dage","One for every day – 7-pack, week view")},{src:"img/offer-02.webp",w:810,h:1013,alt:L("Nyhed i shoppen – 3-pack til 599 kr","New in the shop – 3-pack for 599 SEK")},{src:"img/offer-03.webp",w:810,h:1013,alt:L("Byg din egen bundle – 10 % med kode","Build your own bundle – 10% with code")},{src:"img/offer-04.webp",w:810,h:1013,alt:L("Køb 2 få 3 – tre boxershorts over en papkasse","Buy 2 get 3 – boxers above a cardboard box")},{src:"img/offer-05.webp",w:810,h:1013,alt:L("25 % på 3-packs – model med kode","25% off 3-packs – model with code")},{src:"img/offer-06.webp",w:810,h:1013,alt:L("Spar 25 % på 3-packs – prisbadge 450 kr","Save 25% on 3-packs – 450 SEK price badge")},{src:"img/offer-07.webp",w:810,h:1013,alt:L("Et liv med 7 premium lyocell-boxershorts – køb 5 få 2 gratis","A life with 7 premium lyocell boxers – buy 5 get 2 free")},{src:"img/offer-08.webp",w:810,h:1013,alt:L("2 packs, 14 par, et år dækket","2 packs, 14 pairs, a year covered")},{src:"img/offer-09.webp",w:810,h:1013,alt:L("Nu tilgængelig – Shades of Green, 3-pack til 599 kr","Now available – Shades of Green, 3-pack for 599 SEK")},{src:"img/offer-10.webp",w:810,h:1013,alt:L("Mix & match – 10 % med kode","Mix & match – 10% with code")},{src:"img/offer-11.webp",w:810,h:1013,alt:L("Køb 2 x 3-packs, få 1 x 3-pack gratis","Buy 2x 3-packs, get 1x 3-pack free")},{src:"img/offer-12.webp",w:810,h:1013,alt:L("Sale – 25 % rabat på 3-packs","Sale – 25% off 3-packs")},{src:"img/offer-13.webp",w:810,h:1013,alt:L("Spar 25 % på 3-packs – livsstilsbillede","Save 25% on 3-packs – lifestyle image")},{src:"img/offer-14.webp",w:810,h:1013,alt:L("Spar 544 kr på premiumboxershorts – 7-pack","Save 544 SEK on premium boxers – 7-pack")},{src:"img/offer-15.webp",w:810,h:1013,alt:L("Ny variant – Shades of Green med længere ben","New variant – Shades of Green with longer legs")},{src:"img/offer-16.webp",w:810,h:1013,alt:L("10 % rabat på din egen bundle","10% off your own bundle")},{src:"img/offer-17.webp",w:810,h:1013,alt:L("Noteapp-annonce – køb 3 x 3-pack og få 1 gratis","Notes-app ad – buy 3x 3-pack and get 1 free")},{src:"img/offer-18.webp",w:810,h:1013,alt:L("Spar 544 kr – 7-pack er den bedste værdi","Save 544 SEK – 7-pack is the best value")},{src:"img/offer-19.webp",w:810,h:1013,alt:L("Nu live i shoppen – Shades of Green long","Now live in the shop – Shades of Green long")},{src:"img/offer-20.webp",w:810,h:1013,alt:L("Valborgrea – byg din bundle","Valborg sale – build your bundle")},{src:"img/offer-21.webp",w:810,h:1013,alt:L("25 % rabat på 3-packs – prisbadge 435 kr","25% off 3-packs – 435 SEK price badge")},{src:"img/offer-22.webp",w:810,h:1013,alt:L("Nyhed – Shades of Green long, 3-pack til 599 kr","New – Shades of Green long, 3-pack for 599 SEK")},{src:"img/offer-23.webp",w:810,h:1013,alt:L("10 % rabat – mix & match din egen bundle","10% off – mix & match your own bundle")},{src:"img/offer-24.webp",w:810,h:1013,alt:L("25 % rabat på alle 3-packs – skovbillede","25% off all 3-packs – forest image")},{src:"img/offer-25.webp",w:810,h:1013,alt:L("Spar 25 % på 3-packs – tre priser og kode","Save 25% on 3-packs – three prices and code")},{src:"img/offer-26.webp",w:810,h:1013,alt:L("Weekendtilbud – 20 % ekstra rabat på mix & match","Weekend offer – extra 20% off mix & match")}]},{k:"USP / Benefit",h:140,d:52,items:[{src:"img/usp-01.webp",w:810,h:1013,alt:L("Move freely – syv farver på en løbebane, med USP'er","Move freely – seven colours on a running track, with USP callouts")},{src:"img/usp-02.webp",w:810,h:1013,alt:L("Move freely – grå boxer med orange kant på løbebane","Move freely – grey boxer with orange trim on a running track")},{src:"img/usp-03.webp",w:810,h:1013,alt:L("Skøn som holder formen – model på hotelgang, detalje af sidesøm","Comfort that holds its shape – model in a hotel corridor, side-seam detail")},{src:"img/usp-04.webp",w:810,h:1013,alt:L("Ny farve hver dag, samme komfort – FSC-certificeret lyocell","A new colour every day, same comfort – FSC-certified lyocell")},{src:"img/usp-05.webp",w:810,h:1013,alt:L("Maxad komfort – 7-pack, model i sofa","Maximum comfort – 7-pack, model on a sofa")},{src:"img/usp-06.webp",w:810,h:1013,alt:L("Underbukser bygget til bevægelse – gul boxer","Underwear built for movement – yellow boxer")},{src:"img/usp-07.webp",w:810,h:1013,alt:L("Skøn som holder formen – bordeaux, detalje af sidesøm","Comfort that holds its shape – burgundy, side-seam detail")},{src:"img/usp-08.webp",w:810,h:1013,alt:L("Din frugt fortjener en skøn følelse – model med appelsiner","Your fruit deserves a great feeling – model with oranges")},{src:"img/usp-09.webp",w:810,h:1013,alt:L("Maxad komfort – limegrøn boxer","Maximum comfort – lime-green boxer")},{src:"img/usp-10.webp",w:810,h:1013,alt:L("Svensk design, høj komfort","Swedish design, high comfort")},{src:"img/usp-11.webp",w:810,h:1013,alt:L("Skøn som holder formen – grøn, detalje af sidesøm","Comfort that holds its shape – green, side-seam detail")},{src:"img/usp-12.webp",w:810,h:1013,alt:L("Easy Boys – blå boxer strakt mellem to hænder","Easy Boys – blue boxer stretched between two hands")},{src:"img/usp-13.webp",w:810,h:1013,alt:L("Aldrig mere justere – unikke sidepaneler","Never adjust again – unique side panels")},{src:"img/usp-14.webp",w:810,h:1013,alt:L("Boxers i lyocell – bløde, åndbare, kølige","Lyocell boxers – soft, breathable, cool")},{src:"img/usp-15.webp",w:810,h:1013,alt:L("Jeg troede, underbukser var underbukser – rød boxer med fordele","I thought underwear was just underwear – red boxer with benefits")},{src:"img/usp-16.webp",w:810,h:1013,alt:L("Maxad komfort – grå boxer, model på grå baggrund","Maximum comfort – grey boxer, model on grey background")},{src:"img/usp-17.webp",w:810,h:1013,alt:L("Jeg troede, underbukser var underbukser – grøn boxer, 500.000+ solgte","I thought underwear was just underwear – green boxer, 500,000+ sold")},{src:"img/usp-18.webp",w:810,h:1013,alt:L("Skabt til at sidde rigtigt – selfie i seng","Made to sit right – bed selfie")},{src:"img/usp-19.webp",w:810,h:1013,alt:L("Bløde, luftige, behagelige – lilla boxer","Soft, airy, comfortable – purple boxer")},{src:"img/usp-20.webp",w:810,h:1013,alt:L("Morgen, middag, aften – samme pasform","Morning, noon, evening – same fit")}]},{k:"Native",h:200,d:40,items:[{src:"img/native-01.webp",w:810,h:1013,alt:L("Native-annonce – spejlselfie: »Underbukser er bare underbukser« – jeg før Kim Denzler","Native ad – mirror selfie: “Underwear is just underwear” – me before Kim Denzler")},{src:"img/native-02.webp",w:810,h:1013,alt:L("Native-annonce – POV med vindruer i sengen","Native ad – POV with grapes in bed")},{src:"img/native-03.webp",w:810,h:1013,alt:L("Native-annonce – »Jeg kommer aldrig til at gå tilbage«","Native ad – “I’m never going back”")},{src:"img/native-04.webp",w:810,h:1013,alt:L("Native-annonce – har erstattet alle gamle underbukser","Native ad – replaced all my old underwear")},{src:"img/native-05.webp",w:810,h:1013,alt:L("Native-annonce – spejlselfie med ansigtsmaske og kaffe","Native ad – mirror selfie with face mask and coffee")},{src:"img/native-06.webp",w:810,h:1013,alt:L("Native-annonce – »Min største flex 2026«","Native ad – “My biggest flex of 2026”")},{src:"img/native-07.webp",w:810,h:1013,alt:L("Native-annonce – #ootd #fitcheck","Native ad – #ootd #fitcheck")}]},{k:"Lifestyle / Brand",h:300,d:58,items:[{src:"img/lifestyle-01.webp",w:810,h:1013,alt:L("Jeg troede, underbukser var underbukser – sort/hvid, model ved vindue","I thought underwear was just underwear – black & white, model by a window")},{src:"img/lifestyle-03.webp",w:810,h:1013,alt:L("Jeg troede, underbukser var underbukser – nærbillede, grå boxer","I thought underwear was just underwear – close-up, grey boxer")},{src:"img/lifestyle-02.webp",w:810,h:1013,alt:L("Collage i skoven – grøn boxer, detalje og model på skammel","Forest collage – green boxer, detail and model on a stool")},{src:"img/lifestyle-04.webp",w:810,h:1013,alt:L("Jeg troede, underbukser var underbukser – sort/hvid, model i planter","I thought underwear was just underwear – black & white, model among plants")},{src:"img/lifestyle-06.webp",w:810,h:1013,alt:L("Jeg troede, underbukser var underbukser – orange linning under joggingbukser","I thought underwear was just underwear – orange waistband above joggers")},{src:"img/lifestyle-08.webp",w:810,h:1013,alt:L("Kim Denzler-logo over model i marineblå boxer på seng","Kim Denzler logo over a model in navy boxers on a bed")},{src:"img/lifestyle-05.webp",w:810,h:1013,alt:L("Jeg troede, underbukser var underbukser – sort/hvid, model ved vindue","I thought underwear was just underwear – black & white, model at the window")},{src:"img/lifestyle-07.webp",w:810,h:1013,alt:L("Jeg troede, underbukser var underbukser – gul boxer i sollys","I thought underwear was just underwear – yellow boxer in sunlight")},{src:"img/lifestyle-09.webp",w:810,h:1013,alt:L("Hvid boxer i morgenlys – brandbillede","White boxer in morning light – brand image")}]}];
+const SONER_WALL=[{k:L("Livsstil (TOF)","Lifestyle (TOF)"),rep:2,items:[{src:"img/soner-life-01.webp",w:1100,h:1100,alt:L("Annonce: Rectangular watches for the 2% who reject the ordinary","Ad: Rectangular watches for the 2% who reject the ordinary")},{src:"img/soner-life-02.webp",w:1100,h:1100,alt:L("Annonce: Rectangular watches for the 2% (tatovering)","Ad: Rectangular watches for the 2% (tattoo)")},{src:"img/soner-life-03.webp",w:1100,h:1100,alt:L("Annonce: For those who drive their own path","Ad: For those who drive their own path")},{src:"img/soner-life-04.webp",w:1100,h:1100,alt:L("Annonce: This kind of watch is…","Ad: This kind of watch is…")},{src:"img/soner-life-05.webp",w:1100,h:1100,alt:L("Annonce: Your everyday watch, but elevated","Ad: Your everyday watch, but elevated")}]},{k:L("Rektangulær mod den runde norm (TOF)","Rectangular vs. the round norm (TOF)"),rep:2,items:[{src:"img/soner-round-01.webp",w:1100,h:1100,alt:L("Annonce: Rectangular watches with a classic feel","Ad: Rectangular watches with a classic feel")},{src:"img/soner-round-02.webp",w:1100,h:1100,alt:L("Annonce: Not another round watch","Ad: Not another round watch")},{src:"img/soner-round-03.webp",w:1100,h:1100,alt:L("Annonce: Defy the round norm","Ad: Defy the round norm")},{src:"img/soner-round-04.webp",w:1100,h:1100,alt:L("Annonce: Round is the norm. But not here.","Ad: Round is the norm. But not here.")},{src:"img/soner-round-05.webp",w:1100,h:1100,alt:L("Annonce: Timeless. But not typical.","Ad: Timeless. But not typical.")},{src:"img/soner-round-06.webp",w:1100,h:1100,alt:L("Annonce: Classic. Just not like everyone else.","Ad: Classic. Just not like everyone else.")}]},{k:L("Design og håndværk (MOF)","Design and craftsmanship (MOF)"),rep:1,items:[{src:"img/soner-design-01.webp",w:1100,h:1100,alt:L("Annonce: Where individuality meets craftsmanship","Ad: Where individuality meets craftsmanship")},{src:"img/soner-design-02.webp",w:1100,h:1100,alt:L("Annonce: Elevate your style with a rectangular watch","Ad: Elevate your style with a rectangular watch")},{src:"img/soner-design-03.webp",w:1100,h:1100,alt:L("Annonce: Your watch. Your signature.","Ad: Your watch. Your signature.")},{vid:"img/soner-signature.mp4",src:"img/soner-signature.webp",w:720,h:720,alt:L("Annonce (video): Your watch. Your signature.","Ad (video): Your watch. Your signature.")},{src:"img/soner-design-04.webp",w:1100,h:1375,alt:L("Annonce: The wait is over","Ad: The wait is over")},{src:"img/soner-design-05.webp",w:1100,h:1100,alt:L("Annonce: Refine your style with a rectangular watch","Ad: Refine your style with a rectangular watch")},{src:"img/soner-design-06.webp",w:1100,h:1100,alt:L("Annonce: A statement in rectangular design","Ad: A statement in rectangular design")}]},{k:L("Værdi for pengene (MOF)","Value for money (MOF)"),rep:2,items:[{src:"img/soner-value-01.webp",w:1080,h:1080,alt:L("Annonce: If you are paying more, it should feel like more","Ad: If you are paying more, it should feel like more")},{src:"img/soner-value-02.webp",w:1080,h:1080,alt:L("Annonce: Pay for the watch, not the name","Ad: Pay for the watch, not the name")},{src:"img/soner-value-03.webp",w:1080,h:1080,alt:L("Annonce: Quality you can see. Value you can feel.","Ad: Quality you can see. Value you can feel.")},{src:"img/soner-value-04.webp",w:1080,h:1080,alt:L("Annonce: Some brands charge for a logo. We charge for the build.","Ad: Some brands charge for a logo. We charge for the build.")}]},{k:L("Award og social proof (MOF)","Award and social proof (MOF)"),rep:1,items:[{src:"img/soner-award-01.webp",w:1100,h:1100,alt:L("Annonce: Award Winning Watch Design","Ad: Award Winning Watch Design")},{src:"img/soner-award-02.webp",w:1100,h:1100,alt:L("Annonce: Winner 2026, German Design Award","Ad: Winner 2026, German Design Award")},{src:"img/soner-award-03.webp",w:1100,h:1100,alt:L("Annonce: Breaking news: SÖNER vinder German Design Award","Ad: Breaking news: SÖNER wins German Design Award")},{src:"img/soner-award-04.webp",w:1100,h:1100,alt:L("Annonce: Kundeanmeldelse fra Mohamed Y.","Ad: Customer review from Mohamed Y.")},{src:"img/soner-award-05.webp",w:1100,h:1100,alt:L("Annonce: Less than 1% selected","Ad: Less than 1% selected")},{src:"img/soner-award-06.webp",w:1100,h:1100,alt:L("Annonce: Winner: German Design Award 2026","Ad: Winner: German Design Award 2026")},{src:"img/soner-award-07.webp",w:1100,h:1100,alt:L("Annonce: Recognized worldwide","Ad: Recognized worldwide")},{src:"img/soner-award-08.webp",w:1100,h:1100,alt:L("Annonce: Kundeanmeldelse fra Victor Jacome","Ad: Customer review from Victor Jacome")},{src:"img/soner-award-09.webp",w:1100,h:1100,alt:L("Annonce: Kundeanmeldelse fra Mohamed Y. (på håndled)","Ad: Customer review from Mohamed Y. (on the wrist)")},{src:"img/soner-award-10.webp",w:1100,h:1100,alt:L("Annonce: Kundeanmeldelse fra Erik N.","Ad: Customer review from Erik N.")},{src:"img/soner-award-11.webp",w:1100,h:1100,alt:L("Annonce: Kundeanmeldelse: nem at style op og ned","Ad: Customer review: easy to dress up or down")},{src:"img/soner-award-12.webp",w:1100,h:1100,alt:L("Annonce: Kundeanmeldelse: blød rem og balanceret design","Ad: Customer review: soft strap and balanced design")}]},{k:L("Bestsellere (BOF)","Bestsellers (BOF)"),rep:2,items:[{src:"img/soner-best-01.webp",w:1100,h:1375,alt:L("Annonce: A bestseller: Nostalgia Stockholm","Ad: A bestseller: Nostalgia Stockholm")},{src:"img/soner-best-02.webp",w:1100,h:1375,alt:L("Annonce: A bestseller: Amorous Vienna","Ad: A bestseller: Amorous Vienna")},{src:"img/soner-best-03.webp",w:1100,h:1375,alt:L("Annonce: A bestseller: Nostalgia Madrid","Ad: A bestseller: Nostalgia Madrid")},{src:"img/soner-best-04.webp",w:1100,h:1100,alt:L("Annonce: Our most popular rectangular watches","Ad: Our most popular rectangular watches")},{src:"img/soner-best-05.webp",w:1100,h:1375,alt:L("Annonce: A bestseller: Amorous Casablanca","Ad: A bestseller: Amorous Casablanca")}]},{k:L("Lancering og limited edition (BOF)","Launches and limited edition (BOF)"),rep:2,items:[{src:"img/soner-launch-01.webp",w:1100,h:1375,alt:L("Annonce: Bestseller: Nostalgia Agustus","Ad: Bestseller: Nostalgia Agustus")},{src:"img/soner-launch-02.webp",w:1100,h:1375,alt:L("Annonce: The Nostalgia Limited Edition","Ad: The Nostalgia Limited Edition")},{src:"img/soner-launch-03.webp",w:1100,h:1375,alt:L("Annonce: Introducing a new champagne dial","Ad: Introducing a new champagne dial")},{src:"img/soner-launch-04.webp",w:1100,h:1375,alt:L("Annonce: Only 100 pieces per dial","Ad: Only 100 pieces per dial")},{src:"img/soner-launch-05.webp",w:1100,h:1375,alt:L("Annonce: Our latest drop: Nostalgia Agustus","Ad: Our latest drop: Nostalgia Agustus")},{src:"img/soner-launch-06.webp",w:1100,h:1375,alt:L("Annonce: The wait is over: Nostalgia Limited Edition","Ad: The wait is over: Nostalgia Limited Edition")},{src:"img/soner-launch-07.webp",w:1100,h:1375,alt:L("Annonce: Nostalgia Agustus, nu tilgængelig","Ad: Nostalgia Agustus, now available")}]}];
+const wallOf=c=>c&&c.id==="soner"?SONER_WALL:WALL;
+const teaser=c=>{
+ const W=wallOf(c);
+ const N=c.tzN||3;let pick=[];for(let j=0;j<N;j++)W.forEach(r=>{const its=r.items.filter(x=>!x.vid),n=its.length;if(n)pick.push(its[Math.floor(j*n/N)])});
+ const lead=c.id==="soner"?W.find(r=>r.items.length&&/-launch-/.test(r.items[0].src)):null;
+ if(lead){const li=lead.items.filter(x=>!x.vid),ls=[0,2,4,6].map(i=>li[i]).filter(Boolean),oth=[];
+  for(let j=0;j<N;j++)W.forEach(r=>{if(r===lead)return;const its=r.items.filter(x=>!x.vid),n=its.length;if(n)oth.push(its[Math.floor(j*n/N)])});
+  const out=[];let oi=0;ls.forEach(l=>{out.push(l);for(let q=0;q<2&&oi<oth.length;q++)out.push(oth[oi++])});while(oi<oth.length)out.push(oth[oi++]);pick=out}
+ const total=W.reduce((a,r)=>a+r.items.length,0);
+ const half=pick.map(x=>`<img src="${x.src}" width="${x.w}" height="${x.h}" alt="${T(x.alt)}" loading="lazy">`).join("");
+ return `<section class="tz"><div class="tzh"><div><h3>${T(S.tzH)}</h3><p>${T(c.tzP||S.tzP)}</p></div><a class="tzl" href="#dybde-${c.id}">${T(S.tzB)} (${total}) <span>→</span></a></div>
+<a class="mq tzv" href="#dybde-${c.id}" aria-label="${T(S.tzB)}" style="--d:${Math.round(pick.length*8)}s;--dir:normal"><div class="mq-view"><div class="mq-track"><div class="mq-half">${half}</div><div class="mq-half" aria-hidden="true">${half}</div></div></div></a></section>`};
+const WIDTHS=[176,220,124,176,220,150,176,124];
+const wallRow=(r,i)=>{
+ const src=(r.items&&r.items.length)?Array.from({length:(r.rep||1)*r.items.length},(_,n)=>r.items[n%r.items.length]):[];
+ const its=src.length?src.map(x=>x.vid?`<video class="vid" src="${x.vid}" poster="${x.src}" width="${x.w}" height="${x.h}" aria-label="${T(x.alt)}" muted loop playsinline autoplay preload="metadata"></video>`:`<img data-zoom src="${x.src}" width="${x.w}" height="${x.h}" alt="${T(x.alt)}" loading="lazy">`):WIDTHS.map((w,j)=>`<div class="ph ad" style="--h:${(r.h+j*22)%360};width:${WIDTHS[(j+i*3)%WIDTHS.length]}px"><span>${T(S.adPh)}</span></div>`);
+ const half=its.join("");
+ const dur=src.length?Math.round(src.length*5.5):r.d;
+ return `<div class="mq" style="--d:${dur}s;--dir:${i%2?"reverse":"normal"}"><h3>${T(r.k)}</h3><div class="mq-view"><div class="mq-track"><div class="mq-half">${half}</div><div class="mq-half" aria-hidden="true">${half}</div></div></div></div>`};
+const mails=c=>c.stack?`<div class="stackg${c.mix?" mix":""}">${c.shots.map(s=>`<figure${s.half?' class="half"':""}>${img(s)}<figcaption>${T(s.cap)}</figcaption></figure>`).join("")}</div>`:`<div class="emw"><div class="emg" tabindex="0" role="group" aria-label="${T(c.aria||S.mailsAria)}">${c.shots.map(s=>`<figure>${img(s)}<figcaption>${T(s.cap)}</figcaption></figure>`).join("")}</div><div class="emctl" hidden><button type="button" data-em="-1" aria-label="${T(S.emPrev)}">←</button><button type="button" data-em="1" aria-label="${T(S.emNext)}">→</button></div></div>`;
+const wall=c=>`<div class="wall">${wallOf(c).map(wallRow).join("")}</div>`;
+
+const brandHtml=s=>`<section class="sec brand"><div class="bp"><div class="bl"><h2>${T(s.h)}</h2><p class="pull">${T(s.pull)}</p><ul class="btags">${s.chips.map(k=>`<li>${T(k)}</li>`).join("")}</ul></div><div class="br">${s.p.map(p=>`<p>${T(p)}</p>`).join("")}</div></div></section>`;
+const soonTxt=()=>lang==="da"?"Kommer snart":"Coming soon";
+const soonBox=()=>`<div class="soon" role="img" aria-label="${soonTxt()}"><span class="sbig">${soonTxt()}</span><div class="sflow" aria-hidden="true"><b></b><u></u><b></b><u></u><b></b><u></u><b></b></div></div>`;
+const secHtml=(s,c,hasSub)=>s.brand?brandHtml(s):`<section class="sec${s.sub?" sub":""}${hasSub?" has-sub":""}${s.soon?" soon-sec":""}">${s.sub?(s.soon?`<div class="subw"><h3 class="subh">${T(s.h)}</h3><span class="spill"><i></i>${soonTxt()}</span></div>`:`<h3 class="subh">${T(s.h)}</h3>`):`<h2>${T(s.h)}</h2>`}<div class="body">${s.tag?(s.sub?`<h4>${T(s.tag)}</h4>`:`<h3>${T(s.tag)}</h3>`):""}${s.p.map(p=>`<p${s.todo?' class="todo"':""}>${T(p)}</p>`).join("")}${s.pal?pal():""}${s.testi?testiCard(true):""}${s.stats?`<div class="stats">${s.stats.map(k=>`<div><span class="num">${T(k[0])}</span><span>${T(k[1])}</span></div>`).join("")}</div>`:""}${s.soon?soonBox():""}${s.shot!=null?`<figure class="shot${(c.dshots||c.shots)[s.shot].narrow?" narrow":""}${(c.dshots||c.shots)[s.shot].wide?" wide":""}">${img((c.dshots||c.shots)[s.shot])}<figcaption>${T((c.dshots||c.shots)[s.shot].cap)}</figcaption></figure>`:""}</div></section>${s.wall?wall(c):""}${s.mails?mails(c):""}`;
+
+const deepReal=c=>`<div class="wrap"><a class="back" href="#case-${c.id}">${T(S.backOv)}</a>
+<div class="rise">${c.draft?`<p class="draftbar"><i></i>${T(S.draftN)}</p>`:""}<span class="tag">${T(S.deepTag)}</span><h1>${c.t}</h1><p class="hl">${T(c.hl[0])}<em>${T(c.hl[1])}</em></p>${c.credit?`<p class="credit">${T(c.credit)}</p>`:""}</div>
+<div style="height:36px"></div>${c.sections.map((s,i,a)=>secHtml(s,c,!!(a[i+1]&&a[i+1].sub&&!s.sub))).join("")}${nextBox(c)}</div>`;
+
+const deepPh=c=>`<div class="wrap"><a class="back" href="#case-${c.id}">${T(S.backOv)}</a><div class="rise"><span class="tag">${T(S.deepTag)}</span><h1>${c.t}</h1></div>
+<section class="sec" style="margin-top:36px"><h2>${T(S.chUdf)}</h2><div class="body"><p class="big">${T(c.u)}</p></div></section>
+<section class="sec"><h2>${T(S.chTank)}</h2><div class="body"><p class="big">${T(c.s)}</p></div></section>
+<section class="sec"><h2>${T(S.chProc)}</h2><div class="steps">${STEPS.map((p,i)=>`<div><b>0${i+1}</b><h4>${T(p[0])}</h4><p>${T(p[1])}</p></div>`).join("")}</div></section>
+<div class="gal" style="margin-top:0">${["s3","s3","s6"].map((s,i)=>ph(c.h,i+6,s)).join("")}</div>
+<section class="sec"><h2>${T(S.chRes)}</h2><div class="steps res"><div><b>${lang==="da"?"+00 %":"+00%"}</b><p>${lang==="da"?"Indsæt dit tal her":"Insert your number here"}</p></div><div><b>00</b><p>${lang==="da"?"Leverede formater":"Formats delivered"}</p></div><div><b>${lang==="da"?"00 uger":"00 weeks"}</b><p>${lang==="da"?"Fra brief til lancering":"From brief to launch"}</p></div></div></section>
+${nextBox(c)}</div>`;
+const deep=c=>c.sections?deepReal(c):deepPh(c);
+
+const contactBox=()=>`<div class="contact"><div class="cin"><div><h2><em>${T(S.cH1)}</em>${T(S.cH2)}<span class="sel"><span class="hlft"></span><span class="hrgt"></span>${T(S.cH3)}</span></h2><p>${T(S.cP)}</p><p class="mail">shannonsilvasen@gmail.com</p></div>
+<div class="btns"><a class="btn" href="mailto:shannonsilvasen@gmail.com">${T(S.cMail)} <span>→</span></a><a class="btn o" href="https://www.linkedin.com/in/shannon-silvasen-a3a47721b/" target="_blank" rel="noopener">${T(S.cLI)}</a></div></div></div>`;
+
+const DAYIMG=[
+{src:"img/day-1.webp",w:900,h:1106,alt:L("Hardcover-bog og en kop latte på et tæppe","A hardcover book and a cup of latte on a blanket")},
+{src:"img/day-2.webp",w:900,h:1120,alt:L("En roman og en kaffe to go, med anime-trøjen i forgrunden","A novel and a coffee to go, with an anime sweater in the foreground")},
+{src:"img/day-3.webp",w:900,h:1200,alt:L("Håndvægte på gulvet i træningscenteret","Dumbbells on the gym floor")}];
+const HOBS=[
+[L("Læsning","Reading"),L("Jeg læser. Rigtig meget. Hver dag. Jeg elsker at læse.","I read. A lot. Every single day. I love reading.")],
+[L("Bogsamling","Book collecting"),L("Jeg køber bøger. Og ja, det er en hobby for sig selv og ikke det samme som at læse.","I buy books. And yes, that's a hobby of its own, separate from reading.")],
+[L("Anime","Anime"),L("Min yndlings er Attack on Titan.","My favourite is Attack on Titan.")],
+[L("Cozy gaming","Cozy gaming"),L("Hyggelige spil på computeren, som Paralives og Stardew Valley.","Cosy games on the computer, like Paralives and Stardew Valley.")],
+[L("Styrketræning","Strength training"),L("Jeg ser det ikke som en hobby, men som en selvfølge at passe på min krop og mit sind.","I don't see it as a hobby, but as a given: looking after my body and mind.")],
+[L("Mine nærmeste","The people I love"),L("Jeg elsker at bruge tid med min ægtefælle, mine venner og min familie.","I love spending time with my spouse, my friends and my family.")]];
+const BOOKS=[
+["Visual Communication Design",L("Meredith Davis og Jamer Hunt","Meredith Davis and Jamer Hunt"),{src:"img/book-vcd.webp",w:621,h:800,alt:L("Bogomslag: Visual Communication Design","Book cover: Visual Communication Design")}],
+["Type Matters!",L("Jim Williams","Jim Williams"),{src:"img/book-tm.webp",w:360,h:475,alt:L("Bogomslag: Type Matters!","Book cover: Type Matters!")}],
+["Grafisk Kogebog",L("Kaj Johansson, Peter Lundberg og Robert Ryberg","Kaj Johansson, Peter Lundberg and Robert Ryberg"),{src:"img/book-gk2.webp",w:532,h:696,alt:L("Bogomslag: Grafisk Kogebog","Book cover: Grafisk Kogebog")}],
+["Extra Bold",L("Ellen Lupton, Farah Kafei m.fl.","Ellen Lupton, Farah Kafei and others"),{src:"img/book-eb.webp",w:700,h:1050,alt:L("Bogomslag: Extra Bold","Book cover: Extra Bold")}],
+["Graphic Design Solutions",L("Robin Landa","Robin Landa"),{src:"img/book-gds.webp",w:300,h:384,alt:L("Bogomslag: Graphic Design Solutions","Book cover: Graphic Design Solutions")}]];
+
+const more=()=>`<div class="wrap"><a class="back" href="#om-mig">${T(S.mBack)}</a>
+<div class="rise"><span class="tag">${T(S.mTag)}</span><h1>${T(S.mH)}</h1><p class="lead">${T(S.mLead)}</p></div>
+<div style="height:36px"></div>
+<section class="sec"><h2>${T(S.mDay)}</h2><div class="body"><p class="big">${T(S.mDayP)}</p><div class="dayph">${DAYIMG.map(x=>img(x)).join("")}</div></div></section>
+<section class="sec"><h2>${T(S.mOrig)}</h2><div class="body"><p class="big">${T(S.mOrigT)}</p><p>${T(S.mOrigP)}</p></div></section>
+<section class="sec"><h2>${T(S.mMot)}</h2><div class="body"><ul class="hobs"><li><b>${T(S.mMotR[0])}</b><span>${T(S.mMotR[1])}</span></li>${S.mMotX.map(x=>`<li><b>${T(x[0])}</b><span>${T(x[1])}</span></li>`).join("")}</ul></div></section>
+<section class="sec"><h2>${T(S.mGB)}</h2><div class="body"><div class="gbd"><div><span class="gk">☀︎ ${T(S.mGood)}</span><b>${T(S.mGoodH)}</b><p>${T(S.mGoodT)}</p><p>${T(S.mGoodT2)}</p></div><div class="bad"><span class="gk">☁︎ ${T(S.mBad)}</span><b>${T(S.mBadH)}</b><p>${T(S.mBadT)}</p><p>${T(S.mBadT2)}</p></div></div></div></section>
+<section class="sec"><h2>${T(S.mHob)}</h2><div class="body"><ul class="hobs">${HOBS.map(x=>`<li><b>${T(x[0])}</b><span>${T(x[1])}</span></li>`).join("")}</ul></div></section>
+<section class="sec"><h2>${T(S.mBooks)}</h2><div class="body"><div class="books">${BOOKS.map((b,i)=>`<figure>${b[2]?img(b[2]):ph(30+i*60,0,"",T(S.mCover))}<figcaption><b>${b[0]}</b><br>${T(b[1])}</figcaption></figure>`).join("")}</div></div></section>
+<section class="sec"><h2>${T(S.mFun)}</h2><div class="body"><ul class="facts">${[1,2,3,4,5,6].map(n=>{const r=S.mFunR[n-1];return `<li><span class="n">0${n}</span><p${r?"":' class="todo"'}>${T(r||S.mFunT)}</p></li>`}).join("")}</ul></div></section>
+${contactBox()}</div>`;
+
+const FAQ=[
+[L("Hvad er din holdning til AI, og bruger du det i dit arbejde?","What's your view on AI, and do you use it in your work?"),[
+ L("Jeg bruger AI i min hverdag, men som et værktøj og ikke som en erstatning for mit eget håndværk. Jeg bruger det til billedgenerering og prompting og til at få et første udkast hurtigt på plads. Derefter sætter jeg mine egne øjne på og bruger mine færdigheder til at gøre det til noget, der virker. Det er min vurdering af brand, målgruppe og kvalitet, der afgør, hvad der bliver brugt.","I use AI in my everyday work, but as a tool and not as a replacement for my own craft. I use it for image generation and prompting, and to get a first draft in place quickly. Then I put human eyes on it and use my skills to turn it into something that actually works. My judgement of the brand, the audience and the quality decides what gets used."),
+ L("Jeg har arbejdet med Claude, Figmas AI, Higgsfield og Kive.","I've worked with Claude, Figma's AI, Higgsfield and Kive."),
+ L("AI er ikke et must for mig. Jeg kan altid lave alt selv uden. Hvis jeres arbejdsplads helst arbejder uden AI, er det helt fint. Går I op i at bruge det, er jeg klar og kan selv komme med forslag til, hvordan det kan indgå i jeres designflow.","AI isn't a must for me. I can always do everything myself without it. If your workplace prefers to work without AI, that's completely fine. If you care about using it, I'm ready, and I can come up with my own suggestions for how to bring it into your design workflow.")]],
+[L("Hvilke programmer og værktøjer arbejder du i?","Which programs and tools do you work in?"),[
+ L("Jeg arbejder i Figma og Adobe (Illustrator, InDesign og Photoshop). For nylig er jeg begyndt at lære mig selv Affinity, og jeg har også arbejdet i Canva Pro.","I work in Figma and Adobe (Illustrator, InDesign and Photoshop). I've recently started teaching myself Affinity, and I've also worked in Canva Pro.")]],
+[L("Kan du arbejde remote eller hybrid?","Can you work remotely or hybrid?"),[
+ L("Ja, jeg er fleksibel. Jeg har erfaring med både fysisk fremmøde, remote og hybrid og er komfortabel med det hele.","Yes, I'm flexible. I have experience with on-site, remote and hybrid work, and I'm comfortable with all of it.")]],
+[L("Tager du freelanceopgaver ved siden af?","Do you take on freelance work on the side?"),[
+ L("Nej, jeg tager ikke freelanceopgaver ved siden af.","No, I don't take on freelance work on the side.")]],
+[L("Hvor kan jeg få dit CV?","Where can I get your CV?"),[
+ L("Du kan downloade det i boksen nederst på siden, under „Kunne vi være et godt match?“.","You can download it from the box at the bottom of the page, under “Could we be a good match?”.")]]];
+
+const faqBox=()=>`<section class="faq"><h2>${T(S.faqH)}</h2><div class="faq-list">${FAQ.map(f=>`<details><summary>${T(f[0])}<span class="pm" aria-hidden="true"></span></summary><div class="ans">${f[1].map(a=>`<p>${T(a)}</p>`).join("")}</div></details>`).join("")}</div></section>`;
+
+const TESTI=[{k:"tsCli",real:true},{k:"tsEmp",q:TQ2}];
+const testiInner=t=>t.q?`<span class="kind">${T(S[t.k])}</span><span class="qm" aria-hidden="true">“</span><blockquote><p>${T(t.q.q)}</p></blockquote><figcaption class="who"><b>${t.q.who}</b><span>${t.q.co}</span>${T(t.q.note)?`<em class="tnote">${T(t.q.note)}</em>`:""}</figcaption>`:t.real?`<span class="kind">${T(S[t.k])}</span><span class="qm" aria-hidden="true">“</span><blockquote><p>${T(TQ.pre)}${mj()}${T(TQ.post)}</p></blockquote><figcaption class="who"><b>${TQ.who}</b><span>${TQ.co}</span>${T(TQ.note)?`<em class="tnote">${T(TQ.note)}</em>`:""}</figcaption>`:`<span class="kind">${T(S[t.k])}</span><span class="qm" aria-hidden="true">“</span><blockquote><p class="todo">${T(S.tsQ)}</p></blockquote><figcaption class="who"><b class="todo">${T(S.tsN)}</b><span class="todo">${T(S.tsC)}</span></figcaption>`;
+const testiCard=solo=>`<figure class="tc${solo?" solo":""}">${testiInner(TESTI[0])}</figure>`;
+const testiBox=()=>`<section class="tst"><h2>${T(S.tsH)}</h2><div class="tcar" role="region" aria-roledescription="carousel" aria-label="${T(S.tsH)}"><div class="ttrack" tabindex="0">${TESTI.map((t,n)=>`<figure class="tc" role="group" aria-roledescription="slide" aria-label="${n+1} / ${TESTI.length}">${testiInner(t)}</figure>`).join("")}</div><div class="tctl"><div class="tdots">${TESTI.map((k,n)=>`<button type="button" data-ti="${n}" aria-label="${T(S.tsGo)} ${n+1}"${n?"":' aria-current="true"'}></button>`).join("")}</div><div class="tar"><span class="tcount" aria-live="polite">1 / ${TESTI.length}</span><button type="button" data-td="-1" aria-label="${T(S.tsPrev)}">←</button><button type="button" data-td="1" aria-label="${T(S.tsNext)}">→</button></div></div></div></section>`;
+
+const about=()=>`<div class="wrap"><div class="ab"><div class="pt"><img class="a" src="img/shannon-portrait.webp" width="1000" height="1250" alt="${T(S.photoAlt)}"><img class="b" src="img/shannon-fun.webp" width="1000" height="1250" alt="" loading="lazy"></div><div><span class="tag">${T(S.aboutTag)}</span><h1 style="font-size:clamp(40px,5vw,64px);margin-top:6px">${T(S.aboutH)}</h1>
+<p class="first">${T(S.ab1)}</p>
+<div class="proof"><div><span class="num">${T(S.pf2n)}</span><span>${T(S.pf2l)}</span></div><div><span class="num">${T(S.pf1n)}</span><span>${T(S.pf1l)}</span></div><div><span class="num">${T(S.pf3n)}</span><span>${T(S.pf3l)}</span></div></div>
+<h4>${T(S.abDo)}</h4><div class="tags">${T(S.doTags).split("|").map((x,i)=>`<a href="#filter-${["annonce","email","identitet","print"][i]}">${x}</a>`).join("")}</div>
+<h4>${T(S.abInd)}</h4><div class="tags">${T(S.indTags).split("|").map(x=>`<span>${x}</span>`).join("")}</div>
+<div class="more"><a href="#mere-om-mig">${T(S.mLink)} →</a></div></div></div>
+${testiBox()}
+${faqBox()}
+${contactBox()}</div>`;
+
+/* ---------- Chrome, routing, language ---------- */
+function chrome(){
+ $("#nav").innerHTML=`<a href="#home" data-n="home">${T(S.navCases)}</a><a href="#om-mig" data-n="om-mig">${T(S.navAbout)}<span class="hide-s">${T(S.navContact)}</span></a>`;
+ $("#foot").innerHTML=`<span class="hand">${T(S.thanks)}</span>${T(S.foot)}`;
+ $("#navtalk").innerHTML=T(S.navTalk)+" →";
+ document.documentElement.lang=lang;
+ document.title=T(S.title);
+ document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.l===lang)));
+}
+function view(){const x=(location.hash||"#home").slice(1);let m;
+ if(x==="om-mig")return["om-mig",about()];
+ if(x==="mere-om-mig")return["om-mig",more()];
+ if((m=x.match(/^case-(.+)$/))&&get(m[1]))return["home",quick(get(m[1]))];
+ if((m=x.match(/^dybde-(.+)$/))&&get(m[1]))return["home",deep(get(m[1]))];
+ if((m=x.match(/^filter-(annonce|email|identitet|print)$/)))return["home",home(m[1])];
+ return["home",home()]}
+const vidObs="IntersectionObserver" in window?new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(matchMedia("(prefers-reduced-motion:reduce)").matches){v.pause();return}if(e.isIntersecting){const p=v.play();if(p&&p.catch)p.catch(()=>{})}else v.pause()}),{rootMargin:"120px"}):null;
+function watchVids(){document.querySelectorAll(".mq video").forEach(v=>{v.muted=true;if(vidObs)vidObs.observe(v)})}
+function render(top){const v=view();app.innerHTML=v[1];watchVids();emInit();
+ if(top){const ch=location.hash.startsWith("#filter-")&&$(".chips");if(ch)ch.scrollIntoView();else scrollTo(0,0)}
+ document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on",a.dataset.n===v[0]))}
+function setLang(l){lang=l;try{localStorage.setItem("lang",l)}catch(e){}chrome();render(false)}
+
+document.querySelector(".lang").addEventListener("click",e=>{const b=e.target.closest("button[data-l]");if(b&&b.dataset.l!==lang)setLang(b.dataset.l)});
+app.addEventListener("click",e=>{
+ const b=e.target.closest(".chip");
+ if(b){document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x===b));document.querySelectorAll(".card").forEach(c=>c.hidden=b.dataset.f!=="alle"&&!c.dataset.c.split(" ").includes(b.dataset.f));return}
+ const sb=e.target.closest("[data-scroll]");
+ if(sb){const t=$(".cshead");if(t)t.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});return}
+ const z=e.target.closest("img[data-zoom]");
+ if(z){const lb=$("#lb");lb.querySelector("img").src=z.currentSrc||z.src;lb.querySelector("img").alt=z.alt;if(lb.showModal)lb.showModal()}
+});
+$("#lb").addEventListener("click",()=>$("#lb").close());
+/* testimonial carousel */
+const tcIdx=t=>{const sl=[...t.children];let b=0,d=1e9;sl.forEach((x,i)=>{const v=Math.abs(x.offsetLeft-t.scrollLeft);if(v<d){d=v;b=i}});return b};
+const tcGo=(car,i)=>{const t=car.querySelector(".ttrack"),n=t.children.length;i=(i+n)%n;const rm=matchMedia("(prefers-reduced-motion:reduce)").matches;t.scrollTo({left:t.children[i].offsetLeft,behavior:rm?"auto":"smooth"})};
+const tcSync=car=>{const t=car.querySelector(".ttrack"),i=tcIdx(t);car.querySelectorAll(".tdots button").forEach((b,n)=>{if(n===i)b.setAttribute("aria-current","true");else b.removeAttribute("aria-current")});const c=car.querySelector(".tcount");if(c)c.textContent=(i+1)+" / "+t.children.length};
+app.addEventListener("click",e=>{const b=e.target.closest("[data-td],[data-ti]");if(!b)return;const car=b.closest(".tcar"),t=car.querySelector(".ttrack");
+ tcGo(car,b.dataset.ti!==undefined?+b.dataset.ti:tcIdx(t)+ +b.dataset.td)});
+app.addEventListener("keydown",e=>{const t=e.target.closest&&e.target.closest(".ttrack");if(!t||(e.key!=="ArrowLeft"&&e.key!=="ArrowRight"))return;e.preventDefault();const car=t.closest(".tcar");tcGo(car,tcIdx(t)+(e.key==="ArrowRight"?1:-1))});
+let tcRaf=0;app.addEventListener("scroll",e=>{const t=e.target;if(!t.classList||!t.classList.contains("ttrack"))return;cancelAnimationFrame(tcRaf);tcRaf=requestAnimationFrame(()=>tcSync(t.closest(".tcar")))},true);
+const emSync=w=>{const g=w.querySelector(".emg"),c=w.querySelector(".emctl");if(!g||!c)return;const im=g.querySelector("img");if(im&&im.offsetHeight)w.style.setProperty("--emy",(im.offsetHeight/2)+"px");const max=g.scrollWidth-g.clientWidth;c.hidden=max<=2;const [a,b]=c.querySelectorAll("button");a.disabled=g.scrollLeft<=2;b.disabled=g.scrollLeft>=max-2};
+function emInit(){document.querySelectorAll(".emw").forEach(emSync)}
+app.addEventListener("click",e=>{const b=e.target.closest("[data-em]");if(!b)return;const w=b.closest(".emw"),g=w.querySelector(".emg"),f=g.querySelector("figure"),rm=matchMedia("(prefers-reduced-motion:reduce)").matches;g.scrollBy({left:+b.dataset.em*(f.offsetWidth+20),behavior:rm?"auto":"smooth"})});
+let emRaf=0;app.addEventListener("scroll",e=>{const g=e.target;if(!g.classList||!g.classList.contains("emg"))return;cancelAnimationFrame(emRaf);emRaf=requestAnimationFrame(()=>emSync(g.closest(".emw")))},true);
+addEventListener("resize",emInit);
+addEventListener("hashchange",()=>render(true));
+chrome();render(true);
+</script>
