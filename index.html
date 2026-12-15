@@ -801,10 +801,9 @@ const reel=()=>`<section class="reel" aria-label="${T(S.title)}"><div class="sta
 
 <div class="rbs"><div class="rb"><i></i></div><div class="rb"><i></i></div><div class="rb"><i></i></div></div></div>
 <div class="glass"><div class="gtop"><div class="avr"><img src="img/shannon-avatar.webp" width="320" height="320" alt="${T(S.photoAlt)}"></div><div class="hnote" aria-hidden="true"><div class="hand hi">${T(S.hHi)}</div><svg viewBox="0 0 90 50"><path d="M70 2C64 28 36 38 6 32"/><path d="M6 32l9 9.5M6 32l12-5.2"/></svg></div></div>
-<div class="gpill mono"><i></i>${T(S.pillShort)}</div>
 <h1 class="disp"><em>${T(S.h1i)}</em> ${T(S.h1m).trim()} <span class="circ">${T(S.h1c)}<svg viewBox="0 0 200 64" preserveAspectRatio="none" aria-hidden="true"><path d="M22 34C16 12 70 4 112 6C170 8 198 26 176 46C152 62 70 62 32 52C8 44 6 26 40 14"/></svg></span>${T(S.h1e)}</h1>
 <p>${T(S.heroP)}</p><div class="gts">${F.slice(1).map(f=>`<a class="gt" href="#filter-${f[0]}">${T(f[1])}</a>`).join("")}</div>
-<div class="gbot"><button type="button" class="seebtn" data-scroll>${T(S.seeCases)}<span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></button><div class="hand" aria-hidden="true">${T(S.hLine2)}</div></div></div></section>`;
+<div class="gbot"><button type="button" class="seebtn" data-scroll>${T(S.seeCases)}<span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></button></div></div></section>`;
 const strip=()=>`<div class="strip"><div><div class="disp">${T(S.st1n)}</div><div class="mono">${T(S.st1l)}</div></div><div><div class="disp">${T(S.st2n)}</div><div class="mono">${T(S.st2l)}</div></div><div><div class="disp">${T(S.st3n)}</div><div class="mono">${T(S.st3l)}</div></div></div>`;
 
 const home=(fl="alle")=>`<div class="wrap home">${reel()}${strip()}
